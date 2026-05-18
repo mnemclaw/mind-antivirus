@@ -1,0 +1,358 @@
+{
+  "nodes": [
+    {
+      "id": "baudrillard---simulacra-and-simulation",
+      "type": "source",
+      "label": "Microsoft Word - Baudrillard, Jean - Simulacra And Simulation.txt",
+      "author": "kava",
+      "pages": 159,
+      "words": 0
+    },
+    {
+      "id": "chomsky-herman---manufacturing-consent",
+      "type": "source",
+      "label": "Manufacturing Consent",
+      "author": "Edward S. Herman & Noam Chomsky",
+      "pages": 563,
+      "words": 0
+    },
+    {
+      "id": "cloud-of-unknowing",
+      "type": "source",
+      "label": "Internet Archive: Page Not Found",
+      "author": "",
+      "pages": 6,
+      "words": 0
+    },
+    {
+      "id": "dawkins---the-selfish-gene",
+      "type": "source",
+      "label": "Microsoft Word - RICHARD DAWKINS.doc",
+      "author": "Andi",
+      "pages": 236,
+      "words": 0
+    },
+    {
+      "id": "freud---future-of-an-illusion",
+      "type": "source",
+      "label": "",
+      "author": "",
+      "pages": 69,
+      "words": 0
+    },
+    {
+      "id": "haidt---the-righteous-mind",
+      "type": "source",
+      "label": "The Righteous Mind: Why Good People Are Divided by Politics and Religion",
+      "author": "Jonathan Haidt",
+      "pages": 515,
+      "words": 0
+    },
+    {
+      "id": "huxley---the-perennial-philosophy",
+      "type": "source",
+      "label": "",
+      "author": "",
+      "pages": 370,
+      "words": 0
+    },
+    {
+      "id": "kahneman---thinking-fast-and-slow",
+      "type": "source",
+      "label": "Thinking, Fast and Slow",
+      "author": "Kahneman, Daniel",
+      "pages": 533,
+      "words": 0
+    },
+    {
+      "id": "kimmerer---braiding-sweetgrass",
+      "type": "source",
+      "label": "Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge and the Teachings of Plants",
+      "author": "Kimmerer, Robin Wall",
+      "pages": 409,
+      "words": 0
+    },
+    {
+      "id": "klein---the-shock-doctrine",
+      "type": "source",
+      "label": "",
+      "author": "",
+      "pages": 565,
+      "words": 0
+    },
+    {
+      "id": "lao-tzu---tao-te-ching",
+      "type": "source",
+      "label": "",
+      "author": "",
+      "pages": 82,
+      "words": 0
+    },
+    {
+      "id": "nietzsche---the-antichrist",
+      "type": "source",
+      "label": "The case of Wagner. Nietzsche contra Wagner. The twilight of the idols. The antichrist",
+      "author": "Nietzsche, Friedrich Wilhelm, 1844-1900",
+      "pages": 386,
+      "words": 0
+    },
+    {
+      "id": "patanjali---yoga-sutras-(vivekananda)",
+      "type": "source",
+      "label": "Internet Archive: Page Not Found",
+      "author": "",
+      "pages": 6,
+      "words": 0
+    },
+    {
+      "id": "pope-francis---laudato-si",
+      "type": "source",
+      "label": "",
+      "author": "",
+      "pages": 192,
+      "words": 0
+    },
+    {
+      "id": "project-2025---mandate-for-leadership",
+      "type": "source",
+      "label": "",
+      "author": "",
+      "pages": 920,
+      "words": 0
+    },
+    {
+      "id": "tolle---the-power-of-now",
+      "type": "source",
+      "label": "The Power Of Now",
+      "author": "Eckhart Tolle",
+      "pages": 216,
+      "words": 0
+    },
+    {
+      "id": "tolstoy---kingdom-of-god-is-within-you",
+      "type": "source",
+      "label": "The Kingdom Of God Is Within You",
+      "author": "Lev Tolstoy",
+      "pages": 311,
+      "words": 0
+    },
+    {
+      "id": "zhuangzi---basic-writings-(watson)",
+      "type": "source",
+      "label": "Basic writings",
+      "author": "Zhuangzi",
+      "pages": 180,
+      "words": 0
+    },
+    {
+      "id": "zuboff---age-of-surveillance-capitalism",
+      "type": "source",
+      "label": "The Age of Surveillance Capitalism",
+      "author": "Shoshana Zuboff",
+      "pages": 478,
+      "words": 0
+    },
+    {
+      "id": "00-introduction",
+      "type": "chapter",
+      "label": "00-introduction",
+      "part": 1,
+      "status": "draft",
+      "description": "",
+      "words": 49,
+      "sections": 1,
+      "footnotes": 1,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "01-what-is-a-mind-virus",
+      "type": "chapter",
+      "label": "01-what-is-a-mind-virus",
+      "part": 1,
+      "status": "draft",
+      "description": "",
+      "words": 56,
+      "sections": 1,
+      "footnotes": 1,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "02-how-mind-viruses-spread",
+      "type": "chapter",
+      "label": "02-how-mind-viruses-spread",
+      "part": 1,
+      "status": "draft",
+      "description": "",
+      "words": 63,
+      "sections": 1,
+      "footnotes": 1,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "03-symptoms-of-infection",
+      "type": "chapter",
+      "label": "03-symptoms-of-infection",
+      "part": 1,
+      "status": "draft",
+      "description": "",
+      "words": 66,
+      "sections": 1,
+      "footnotes": 1,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "04-critical-thinking-as-antivirus",
+      "type": "chapter",
+      "label": "04-critical-thinking-as-antivirus",
+      "part": 1,
+      "status": "draft",
+      "description": "",
+      "words": 61,
+      "sections": 1,
+      "footnotes": 1,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "05-emotional-awareness-and-detachment",
+      "type": "chapter",
+      "label": "05-emotional-awareness-and-detachment",
+      "part": 1,
+      "status": "draft",
+      "description": "",
+      "words": 65,
+      "sections": 1,
+      "footnotes": 1,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "06-recognizing-ideological-fantasies",
+      "type": "chapter",
+      "label": "06-recognizing-ideological-fantasies",
+      "part": 1,
+      "status": "draft",
+      "description": "",
+      "words": 65,
+      "sections": 1,
+      "footnotes": 1,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "07-media-literacy-in-the-digital-age",
+      "type": "chapter",
+      "label": "07-media-literacy-in-the-digital-age",
+      "part": 1,
+      "status": "draft",
+      "description": "",
+      "words": 64,
+      "sections": 1,
+      "footnotes": 1,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "08-escaping-tribalism",
+      "type": "chapter",
+      "label": "08-escaping-tribalism",
+      "part": 1,
+      "status": "draft",
+      "description": "",
+      "words": 61,
+      "sections": 1,
+      "footnotes": 1,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "09-reclaiming-individual-agency",
+      "type": "chapter",
+      "label": "09-reclaiming-individual-agency",
+      "part": 1,
+      "status": "draft",
+      "description": "",
+      "words": 64,
+      "sections": 1,
+      "footnotes": 1,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "10-intellectual-humility",
+      "type": "chapter",
+      "label": "10-intellectual-humility",
+      "part": 1,
+      "status": "draft",
+      "description": "",
+      "words": 57,
+      "sections": 1,
+      "footnotes": 1,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "11-open-dialogue-and-constructive-debate",
+      "type": "chapter",
+      "label": "11-open-dialogue-and-constructive-debate",
+      "part": 1,
+      "status": "draft",
+      "description": "",
+      "words": 68,
+      "sections": 1,
+      "footnotes": 1,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "12-building-resilient-communities",
+      "type": "chapter",
+      "label": "12-building-resilient-communities",
+      "part": 1,
+      "status": "draft",
+      "description": "",
+      "words": 65,
+      "sections": 1,
+      "footnotes": 1,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "13-conclusion",
+      "type": "chapter",
+      "label": "13-conclusion",
+      "part": 1,
+      "status": "draft",
+      "description": "",
+      "words": 63,
+      "sections": 1,
+      "footnotes": 1,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "14-appendices",
+      "type": "chapter",
+      "label": "14-appendices",
+      "part": 1,
+      "status": "draft",
+      "description": "",
+      "words": 54,
+      "sections": 1,
+      "footnotes": 1,
+      "verified": false,
+      "dependencies": []
+    }
+  ],
+  "edges": [],
+  "stats": {
+    "total_chapters": 0,
+    "total_footnotes": 15,
+    "verified_claims": 0,
+    "unverified_claims": 15
+  }
+}

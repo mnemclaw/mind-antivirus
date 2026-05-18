@@ -119,6 +119,15 @@ sources:
     source_file: /Users/mnemclaw/stop-evil-sources/Patanjali - Yoga Sutras (Vivekananda).pdf
     key_passages: {}
     used_in_chapters: []
+  piketty-capital-21st:
+    title: Capital in the Twenty-First Century
+    author: Thomas Piketty
+    year: 2014
+    pages: null
+    words: 0
+    source_file: ~/Downloads/Capital in the Twenty-First Century.epub
+    key_passages: {}
+    used_in_chapters: []
   pope-francis---laudato-si:
     title: ''
     author: ''
@@ -165,6 +174,15 @@ sources:
     source_file: /Users/mnemclaw/stop-evil-sources/Zhuangzi - Basic Writings (Watson).pdf
     key_passages: {}
     used_in_chapters: []
+  zizek-sublime-object:
+    title: The Sublime Object of Ideology
+    author: Slavoj Žižek
+    year: 1989
+    pages: null
+    words: 0
+    source_file: ~/Downloads/The Sublime Object of Ideology.epub
+    key_passages: {}
+    used_in_chapters: []
   zuboff---age-of-surveillance-capitalism:
     title: The Age of Surveillance Capitalism
     author: Shoshana Zuboff
@@ -175,6 +193,6 @@ sources:
     key_passages: {}
     used_in_chapters: []
 stats:
-  total: 19
+  total: 21
   total_pages: 6196
   total_words: 2092262

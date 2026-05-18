@@ -37,7 +37,10 @@ def build_index(sources_dir: str = "sources/extracted", output: str = "sources/i
         }
         
         index["stats"]["total"] += 1
-        index["stats"]["total_pages"] += meta.get("pages", 0)
+        pages = meta.get("pages")
+        if pages is None:
+            pages = 0
+        index["stats"]["total_pages"] += pages
         index["stats"]["total_words"] += words
     
     with open(output, "w") as f:
