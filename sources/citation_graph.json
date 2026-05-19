@@ -485,6 +485,19 @@
       ]
     },
     {
+      "id": "08b-the-machine-is-not-the-enemy",
+      "type": "chapter",
+      "label": "The Machine Is Not the Enemy",
+      "part": 3,
+      "status": "draft",
+      "description": "",
+      "words": 1971,
+      "sections": 6,
+      "footnotes": 12,
+      "verified": false,
+      "dependencies": []
+    },
+    {
       "id": "09-reclaiming-individual-agency",
       "type": "chapter",
       "label": "09: Reclaiming Individual Agency",
@@ -1206,9 +1219,9 @@
     }
   ],
   "stats": {
-    "total_chapters": 21,
-    "total_footnotes": 119,
+    "total_chapters": 22,
+    "total_footnotes": 131,
     "verified_claims": 19,
-    "unverified_claims": 100
+    "unverified_claims": 112
   }
 }

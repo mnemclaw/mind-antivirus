@@ -27,6 +27,7 @@ CHAPTER_ORDER = [
     # Part 3: Navigating a Sick World (the system)
     "07-social-media-loop",
     "08-attention-economy",
+    "08b-the-machine-is-not-the-enemy",
     "09-surveillance-apparatus",
     "10-economic-mind-viruses",
     "11-good-people-bad-ideas",
