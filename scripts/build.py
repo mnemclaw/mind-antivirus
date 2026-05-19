@@ -11,19 +11,36 @@ import sys
 from pathlib import Path
 
 CHAPTER_ORDER = [
+    # Part 0: Invitation
     "00-introduction",
+    
+    # Part 1: Understanding the Infection
     "01-what-is-a-mind-virus",
     "02-how-mind-viruses-spread",
     "03-symptoms-of-infection",
+    
+    # Part 2: Building Mental Immunity
     "04-critical-thinking-as-antivirus",
     "05-emotional-awareness-and-detachment",
     "06-recognizing-ideological-fantasies",
+    
+    # Part 3: Navigating a Sick World (the system)
     "07-social-media-loop",
     "08-attention-economy",
     "09-surveillance-apparatus",
     "10-economic-mind-viruses",
     "11-good-people-bad-ideas",
     "12-media-propaganda",
+    
+    # Part 4: Toward a Healthier Culture (the response)
+    "07-media-literacy-in-the-digital-age",
+    "08-escaping-tribalism",
+    "09-reclaiming-individual-agency",
+    "10-intellectual-humility",
+    "11-open-dialogue-and-constructive-debate",
+    "12-building-resilient-communities",
+    
+    # Part 5: The Beginning
     "13-conclusion",
     "14-appendices",
 ]
