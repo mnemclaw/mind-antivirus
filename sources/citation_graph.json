@@ -89,6 +89,14 @@
       "words": 0
     },
     {
+      "id": "feuerbach-essence-christianity",
+      "type": "source",
+      "label": "The Essence of Christianity",
+      "author": "Ludwig Feuerbach",
+      "pages": 238,
+      "words": 0
+    },
+    {
       "id": "freud---future-of-an-illusion",
       "type": "source",
       "label": "",
@@ -102,6 +110,14 @@
       "label": "The Righteous Mind: Why Good People Are Divided by Politics and Religion",
       "author": "Jonathan Haidt",
       "pages": 515,
+      "words": 0
+    },
+    {
+      "id": "heschel-prophets",
+      "type": "source",
+      "label": "The Prophets",
+      "author": "Abraham Joshua Heschel",
+      "pages": 706,
       "words": 0
     },
     {
@@ -166,6 +182,14 @@
       "label": "malcolm-x-autobiography",
       "author": "Unknown",
       "pages": 0,
+      "words": 0
+    },
+    {
+      "id": "merton-conjectures",
+      "type": "source",
+      "label": "Conjectures of a Guilty Bystander",
+      "author": "Thomas Merton",
+      "pages": 362,
       "words": 0
     },
     {
@@ -1036,7 +1060,7 @@
     },
     {
       "from": "10-economic-mind-viruses",
-      "to": "piketty-capital-21st",
+      "to": "merton-conjectures",
       "type": "cites",
       "footnote": "FN-5",
       "pages": [],

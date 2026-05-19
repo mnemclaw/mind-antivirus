@@ -115,6 +115,16 @@ sources:
     format: PDF 1.4
     key_passages: {}
     used_in_chapters: []
+  feuerbach-essence-christianity:
+    title: The Essence of Christianity
+    author: Ludwig Feuerbach
+    year: 2008
+    pages: 238
+    words: 98477
+    source_file: ''
+    format: pdf
+    key_passages: {}
+    used_in_chapters: []
   freud---future-of-an-illusion:
     title: ''
     author: ''
@@ -133,6 +143,16 @@ sources:
     words: 139482
     source_file: /Users/mnemclaw/stop-evil-sources/Haidt - The Righteous Mind.pdf
     format: PDF 1.4
+    key_passages: {}
+    used_in_chapters: []
+  heschel-prophets:
+    title: The Prophets
+    author: Abraham Joshua Heschel
+    year: 2001
+    pages: 706
+    words: 233549
+    source_file: ''
+    format: pdf
     key_passages: {}
     used_in_chapters: []
   huxley---the-perennial-philosophy:
@@ -216,6 +236,16 @@ sources:
     words: 187545
     source_file: ''
     format: EPUB → zipfile
+    key_passages: {}
+    used_in_chapters: []
+  merton-conjectures:
+    title: Conjectures of a Guilty Bystander
+    author: Thomas Merton
+    year: 2013
+    pages: 362
+    words: 127180
+    source_file: ''
+    format: pdf
     key_passages: {}
     used_in_chapters: []
   morozov-net-delusion:
@@ -391,6 +421,6 @@ sources:
     key_passages: {}
     used_in_chapters: []
 stats:
-  total: 37
-  total_pages: 7012
-  total_words: 3900449
+  total: 40
+  total_pages: 8318
+  total_words: 4359655
