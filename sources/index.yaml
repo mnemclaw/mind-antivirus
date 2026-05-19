@@ -9,6 +9,16 @@ sources:
     format: EPUB → Markdown (pandoc/zipfile)
     key_passages: {}
     used_in_chapters: []
+  ambedkar-annihilation:
+    title: ambedkar-annihilation
+    author: Unknown
+    year: null
+    pages: 0
+    words: 37434
+    source_file: /Users/mnemclaw/Downloads/Ambedkar_Annihilation_of_Castes.epub
+    format: EPUB → zipfile extract
+    key_passages: {}
+    used_in_chapters: []
   arendt:
     title: Hannah Arendt - The Origins of Totalitarianism
     author: Unknown
@@ -19,6 +29,16 @@ sources:
     format: EPUB → Markdown (pandoc)
     key_passages: {}
     used_in_chapters: []
+  aslan-no-god-but-god:
+    title: aslan-no-god-but-god
+    author: Unknown
+    year: null
+    pages: 0
+    words: 126921
+    source_file: ''
+    format: EPUB → zipfile
+    key_passages: {}
+    used_in_chapters: []
   baudrillard---simulacra-and-simulation:
     title: Microsoft Word - Baudrillard, Jean - Simulacra And Simulation.txt
     author: kava
@@ -27,6 +47,26 @@ sources:
     words: 57964
     source_file: /Users/mnemclaw/stop-evil-sources/Baudrillard - Simulacra and Simulation.pdf
     format: PDF 1.3
+    key_passages: {}
+    used_in_chapters: []
+  black-elk-speaks:
+    title: black-elk-speaks
+    author: Unknown
+    year: null
+    pages: 0
+    words: 144409
+    source_file: ''
+    format: EPUB → zipfile
+    key_passages: {}
+    used_in_chapters: []
+  chang-kicking-away-ladder:
+    title: chang-kicking-away-ladder
+    author: Unknown
+    year: null
+    pages: 0
+    words: 73166
+    source_file: ''
+    format: EPUB → zipfile
     key_passages: {}
     used_in_chapters: []
   chomsky-herman---manufacturing-consent:
@@ -105,6 +145,16 @@ sources:
     format: PDF 1.4
     key_passages: {}
     used_in_chapters: []
+  jung-archetypes-collected-works:
+    title: Collected Works of C.G. Jung, Volume 9 (Part 1)
+    author: C. G. Jung
+    year: null
+    pages: 552
+    words: 172584
+    source_file: sources/raw/Jung-Archetypes-Collected-Works.pdf
+    format: PDF 1.6
+    key_passages: {}
+    used_in_chapters: []
   kahneman---thinking-fast-and-slow:
     title: Thinking, Fast and Slow
     author: Kahneman, Daniel
@@ -156,6 +206,16 @@ sources:
     words: 6855
     source_file: /Users/mnemclaw/stop-evil-sources/Lao Tzu - Tao Te Ching.pdf
     format: PDF 1.5
+    key_passages: {}
+    used_in_chapters: []
+  malcolm-x-autobiography:
+    title: malcolm-x-autobiography
+    author: Unknown
+    year: null
+    pages: 0
+    words: 187545
+    source_file: ''
+    format: EPUB → zipfile
     key_passages: {}
     used_in_chapters: []
   morozov-net-delusion:
@@ -331,6 +391,6 @@ sources:
     key_passages: {}
     used_in_chapters: []
 stats:
-  total: 31
-  total_pages: 6460
-  total_words: 2766788
+  total: 37
+  total_pages: 7012
+  total_words: 3508847
