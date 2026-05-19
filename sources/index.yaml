@@ -168,6 +168,16 @@ sources:
     format: EPUB → Markdown (pandoc/zipfile)
     key_passages: {}
     used_in_chapters: []
+  newport-digital-minimalism-scan:
+    title: ''
+    author: ''
+    year: null
+    pages: 264
+    words: 71362
+    source_file: sources/raw/Newport-Digital-Minimalism-scan.pdf
+    format: PDF 1.6
+    key_passages: {}
+    used_in_chapters: []
   nietzsche---the-antichrist:
     title: The case of Wagner. Nietzsche contra Wagner. The twilight of the idols.
       The antichrist
@@ -249,6 +259,16 @@ sources:
     format: EPUB → Markdown (pandoc)
     key_passages: {}
     used_in_chapters: []
+  shariati:
+    title: Religion VS Religion By Dr. Ali-Shariati
+    author: Unknown
+    year: null
+    pages: 0
+    words: 25133
+    source_file: /Users/mnemclaw/Downloads/Religion VS Religion By Dr. Ali-Shariati.epub
+    format: EPUB → Markdown (pandoc)
+    key_passages: {}
+    used_in_chapters: []
   tolle---the-power-of-now:
     title: The Power Of Now
     author: Eckhart Tolle
@@ -268,6 +288,16 @@ sources:
     source_file: /Users/mnemclaw/stop-evil-sources/Tolstoy - Kingdom of God Is Within
       You.pdf
     format: PDF 1.4
+    key_passages: {}
+    used_in_chapters: []
+  wu-attention-merchants:
+    title: The Attention Merchants
+    author: Tim Wu
+    year: 2016
+    pages: 0
+    words: 19492
+    source_file: sources/raw/Wu-Attention-Merchants.epub
+    format: EPUB → Markdown
     key_passages: {}
     used_in_chapters: []
   zhuangzi---basic-writings-(watson):
@@ -301,6 +331,6 @@ sources:
     key_passages: {}
     used_in_chapters: []
 stats:
-  total: 28
-  total_pages: 6196
-  total_words: 2650801
+  total: 31
+  total_pages: 6460
+  total_words: 2766788
