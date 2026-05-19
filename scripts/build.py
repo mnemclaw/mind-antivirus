@@ -92,10 +92,19 @@ def build_manuscript(chapters_dir="chapters", output_dir="build", formats=None):
         title = fm.get("title", ch_id)
         words = len(body.split())
         
-        # Build chapter block
+        # Build chapter block with namespace-scoped footnotes
         chapter_block = f"\n\n---\n\n# {title}\n\n"
         chapter_block += f"> Part {part} · {words:,} words · {fm.get('status', 'draft')}\n\n"
-        chapter_block += body
+        
+        # Namespace footnotes: rewrite [^1] → [^ch01-1] to prevent cross-chapter collisions
+        import re as _re
+        prefix = _re.sub(r'[^a-z0-9]', '', ch_id.lower())[:8]
+        def _replace_fn(m):
+            num = m.group(1)
+            return f"[^{prefix}-{num}]"
+        chapter_block += _re.sub(r'\[\^(\d+)\]', _replace_fn, body)
+        # Also fix footnote definitions: [^1]: → [^ch01-1]:
+        chapter_block = _re.sub(r'\[\^(\d+)\]:', lambda m: f"[^{prefix}-{m.group(1)}]:", chapter_block)
         parts[part].append(chapter_block)
     
     # Assemble manuscript with part dividers
