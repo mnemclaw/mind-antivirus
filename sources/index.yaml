@@ -24,7 +24,7 @@ sources:
     author: Unknown
     year: null
     pages: 0
-    words: 566
+    words: 294231
     source_file: /Users/mnemclaw/Downloads/Hannah Arendt - The Origins of Totalitarianism.epub
     format: EPUB → Markdown (pandoc)
     key_passages: {}
@@ -192,7 +192,7 @@ sources:
     author: Unknown
     year: null
     pages: 0
-    words: 9
+    words: 97946
     source_file: /Users/mnemclaw/Downloads/Mutual Aid; a factor of evolution -- kniaz
       Petr Alekseevich Kropotkin -- 90b5c52cdccec27676842809f27d71db -- Anna’s Archive.epub
     format: EPUB → Markdown (pandoc)
@@ -393,4 +393,4 @@ sources:
 stats:
   total: 37
   total_pages: 7012
-  total_words: 3508847
+  total_words: 3900449

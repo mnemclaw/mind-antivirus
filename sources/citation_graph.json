@@ -9,9 +9,25 @@
       "words": 0
     },
     {
+      "id": "ambedkar-annihilation",
+      "type": "source",
+      "label": "ambedkar-annihilation",
+      "author": "Unknown",
+      "pages": 0,
+      "words": 0
+    },
+    {
       "id": "arendt",
       "type": "source",
       "label": "Hannah Arendt - The Origins of Totalitarianism",
+      "author": "Unknown",
+      "pages": 0,
+      "words": 0
+    },
+    {
+      "id": "aslan-no-god-but-god",
+      "type": "source",
+      "label": "aslan-no-god-but-god",
       "author": "Unknown",
       "pages": 0,
       "words": 0
@@ -22,6 +38,22 @@
       "label": "Microsoft Word - Baudrillard, Jean - Simulacra And Simulation.txt",
       "author": "kava",
       "pages": 159,
+      "words": 0
+    },
+    {
+      "id": "black-elk-speaks",
+      "type": "source",
+      "label": "black-elk-speaks",
+      "author": "Unknown",
+      "pages": 0,
+      "words": 0
+    },
+    {
+      "id": "chang-kicking-away-ladder",
+      "type": "source",
+      "label": "chang-kicking-away-ladder",
+      "author": "Unknown",
+      "pages": 0,
       "words": 0
     },
     {
@@ -81,6 +113,14 @@
       "words": 0
     },
     {
+      "id": "jung-archetypes-collected-works",
+      "type": "source",
+      "label": "Collected Works of C.G. Jung, Volume 9 (Part 1)",
+      "author": "C. G. Jung",
+      "pages": 552,
+      "words": 0
+    },
+    {
       "id": "kahneman---thinking-fast-and-slow",
       "type": "source",
       "label": "Thinking, Fast and Slow",
@@ -121,11 +161,27 @@
       "words": 0
     },
     {
+      "id": "malcolm-x-autobiography",
+      "type": "source",
+      "label": "malcolm-x-autobiography",
+      "author": "Unknown",
+      "pages": 0,
+      "words": 0
+    },
+    {
       "id": "morozov-net-delusion",
       "type": "source",
       "label": "morozov-net-delusion",
       "author": "Unknown",
       "pages": 0,
+      "words": 0
+    },
+    {
+      "id": "newport-digital-minimalism-scan",
+      "type": "source",
+      "label": "",
+      "author": "",
+      "pages": 264,
       "words": 0
     },
     {
@@ -185,6 +241,14 @@
       "words": 0
     },
     {
+      "id": "shariati",
+      "type": "source",
+      "label": "Religion VS Religion By Dr. Ali-Shariati",
+      "author": "Unknown",
+      "pages": 0,
+      "words": 0
+    },
+    {
       "id": "tolle---the-power-of-now",
       "type": "source",
       "label": "The Power Of Now",
@@ -198,6 +262,14 @@
       "label": "The Kingdom Of God Is Within You",
       "author": "Lev Tolstoy",
       "pages": 311,
+      "words": 0
+    },
+    {
+      "id": "wu-attention-merchants",
+      "type": "source",
+      "label": "The Attention Merchants",
+      "author": "Tim Wu",
+      "pages": 0,
       "words": 0
     },
     {
@@ -227,181 +299,292 @@
     {
       "id": "00-introduction",
       "type": "chapter",
-      "label": "00-introduction",
-      "part": 1,
+      "label": "00: Introduction — Becoming an Anti-Mind Virus Agent",
+      "part": 0,
       "status": "draft",
-      "description": "",
-      "words": 49,
-      "sections": 1,
-      "footnotes": 1,
+      "description": "Define the mission. What this book is and isn't. Save yourself, then save the others. The virus is everywhere. The cure starts here.",
+      "words": 1025,
+      "sections": 6,
+      "footnotes": 2,
       "verified": false,
       "dependencies": []
     },
     {
       "id": "01-what-is-a-mind-virus",
       "type": "chapter",
-      "label": "01-what-is-a-mind-virus",
+      "label": "01: What Is a Mind Virus?",
       "part": 1,
       "status": "draft",
-      "description": "",
-      "words": 56,
-      "sections": 1,
-      "footnotes": 1,
+      "description": "Define the metaphor. Dawkins' memes. Jung's ideological possession. How ideas hijack minds — and how to recognize it.",
+      "words": 2230,
+      "sections": 6,
+      "footnotes": 6,
       "verified": false,
       "dependencies": []
     },
     {
       "id": "02-how-mind-viruses-spread",
       "type": "chapter",
-      "label": "02-how-mind-viruses-spread",
+      "label": "02: How Mind Viruses Spread",
       "part": 1,
       "status": "draft",
-      "description": "",
-      "words": 63,
-      "sections": 1,
-      "footnotes": 1,
+      "description": "Emotional appeal → repetition → social reinforcement. The propaganda model. Why outrage is the most viral emotion. Algorithms optimize for attention, not truth. This is a business model, not a conspiracy.",
+      "words": 2371,
+      "sections": 6,
+      "footnotes": 9,
       "verified": false,
-      "dependencies": []
+      "dependencies": [
+        "01-what-is-a-mind-virus"
+      ]
     },
     {
       "id": "03-symptoms-of-infection",
       "type": "chapter",
-      "label": "03-symptoms-of-infection",
+      "label": "03: Symptoms of Infection",
       "part": 1,
       "status": "draft",
-      "description": "",
-      "words": 66,
-      "sections": 1,
-      "footnotes": 1,
+      "description": "Inflexible beliefs. Emotional overreaction. Blind loyalty. Why people would rather be possessed than alone. The diagnostic self-test. Freud's illusion: comfort over truth.",
+      "words": 2154,
+      "sections": 7,
+      "footnotes": 6,
       "verified": false,
-      "dependencies": []
+      "dependencies": [
+        "01-what-is-a-mind-virus",
+        "02-how-mind-viruses-spread"
+      ]
     },
     {
       "id": "04-critical-thinking-as-antivirus",
       "type": "chapter",
-      "label": "04-critical-thinking-as-antivirus",
-      "part": 1,
+      "label": "04: Critical Thinking as Antivirus",
+      "part": 2,
       "status": "draft",
-      "description": "",
-      "words": 61,
-      "sections": 1,
-      "footnotes": 1,
+      "description": "Logical fallacies. Evaluating evidence. Skepticism without cynicism. Kahneman's System 1/2. The Pyramid of Arguing. Practical tools for thinking clearly.",
+      "words": 2105,
+      "sections": 6,
+      "footnotes": 4,
       "verified": false,
-      "dependencies": []
+      "dependencies": [
+        "01-what-is-a-mind-virus",
+        "02-how-mind-viruses-spread",
+        "03-symptoms-of-infection"
+      ]
     },
     {
       "id": "05-emotional-awareness-and-detachment",
       "type": "chapter",
-      "label": "05-emotional-awareness-and-detachment",
-      "part": 1,
+      "label": "05: Emotional Awareness and Detachment",
+      "part": 2,
       "status": "draft",
-      "description": "",
-      "words": 65,
-      "sections": 1,
-      "footnotes": 1,
+      "description": "How emotions cloud judgment. Mindfulness. Detaching identity from beliefs. The five-minute diagnostic test. Why people cling to mind viruses because they cannot bear the void.",
+      "words": 2091,
+      "sections": 5,
+      "footnotes": 2,
       "verified": false,
-      "dependencies": []
+      "dependencies": [
+        "03-symptoms-of-infection",
+        "04-critical-thinking-as-antivirus"
+      ]
     },
     {
       "id": "06-recognizing-ideological-fantasies",
       "type": "chapter",
-      "label": "06-recognizing-ideological-fantasies",
-      "part": 1,
+      "label": "06: Recognizing Ideological Fantasies",
+      "part": 2,
       "status": "draft",
-      "description": "",
-      "words": 65,
-      "sections": 1,
-      "footnotes": 1,
+      "description": "Žižek: ideology is not false beliefs — it is unconscious fantasy that structures reality. Cynicism does not free you. The master is asleep. Baudrillard's hyperreal. Why knowing the truth changes nothing.",
+      "words": 2129,
+      "sections": 5,
+      "footnotes": 5,
       "verified": false,
-      "dependencies": []
+      "dependencies": [
+        "04-critical-thinking-as-antivirus",
+        "05-emotional-awareness-and-detachment"
+      ]
     },
     {
       "id": "07-media-literacy-in-the-digital-age",
       "type": "chapter",
-      "label": "07-media-literacy-in-the-digital-age",
-      "part": 1,
+      "label": "07: Media Literacy in the Digital Age",
+      "part": 3,
+      "status": "draft",
+      "description": "Chomsky's five filters. Spotting fake news. Echo chambers. Algorithmic reinforcement. Russian/Chinese troll farms. Deepfakes. How generative AI supercharges disinformation. Practical media diet redesign.",
+      "words": 2250,
+      "sections": 5,
+      "footnotes": 2,
+      "verified": false,
+      "dependencies": [
+        "02-how-mind-viruses-spread",
+        "04-critical-thinking-as-antivirus"
+      ]
+    },
+    {
+      "id": "07-social-media-loop",
+      "type": "chapter",
+      "label": "The Social Media Feedback Loop",
+      "part": 3,
       "status": "draft",
       "description": "",
-      "words": 64,
-      "sections": 1,
-      "footnotes": 1,
+      "words": 1361,
+      "sections": 7,
+      "footnotes": 13,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "08-attention-economy",
+      "type": "chapter",
+      "label": "The Attention Economy",
+      "part": 3,
+      "status": "draft",
+      "description": "",
+      "words": 1329,
+      "sections": 7,
+      "footnotes": 13,
       "verified": false,
       "dependencies": []
     },
     {
       "id": "08-escaping-tribalism",
       "type": "chapter",
-      "label": "08-escaping-tribalism",
-      "part": 1,
+      "label": "08: Escaping Tribalism — and Reclaiming Your Energy",
+      "part": 3,
       "status": "draft",
-      "description": "",
-      "words": 61,
-      "sections": 1,
-      "footnotes": 1,
+      "description": "Group identity → polarization → blind allegiance. Haidt's moral foundations. The attention economy drains political energy. Why outrage is the business model. Slacktivism. Reclaiming your energy through digital minimalism and attention discipline.",
+      "words": 2251,
+      "sections": 6,
+      "footnotes": 4,
       "verified": false,
-      "dependencies": []
+      "dependencies": [
+        "02-how-mind-viruses-spread",
+        "05-emotional-awareness-and-detachment"
+      ]
     },
     {
       "id": "09-reclaiming-individual-agency",
       "type": "chapter",
-      "label": "09-reclaiming-individual-agency",
-      "part": 1,
+      "label": "09: Reclaiming Individual Agency",
+      "part": 3,
+      "status": "draft",
+      "description": "Conscious choices vs. automatic reactions. 'I choose not to' — true freedom is the capacity to say no. Fromm's escape from freedom. Anti self-interest retro-engineered. Value clarification: what do YOU actually want?",
+      "words": 2387,
+      "sections": 6,
+      "footnotes": 2,
+      "verified": false,
+      "dependencies": [
+        "05-emotional-awareness-and-detachment",
+        "08-escaping-tribalism"
+      ]
+    },
+    {
+      "id": "09-surveillance-apparatus",
+      "type": "chapter",
+      "label": "The Surveillance Apparatus",
+      "part": 3,
       "status": "draft",
       "description": "",
-      "words": 64,
-      "sections": 1,
-      "footnotes": 1,
+      "words": 1645,
+      "sections": 7,
+      "footnotes": 14,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "10-economic-mind-viruses",
+      "type": "chapter",
+      "label": "Economic Mind Viruses",
+      "part": 4,
+      "status": "draft",
+      "description": "",
+      "words": 1655,
+      "sections": 7,
+      "footnotes": 15,
       "verified": false,
       "dependencies": []
     },
     {
       "id": "10-intellectual-humility",
       "type": "chapter",
-      "label": "10-intellectual-humility",
-      "part": 1,
+      "label": "10: Intellectual Humility",
+      "part": 4,
+      "status": "draft",
+      "description": "Embrace uncertainty. Admit error. Scientific method and footnotes. Verify thesis AND antithesis. Humility as mental immunity. How to hold convictions without being held by them.",
+      "words": 1694,
+      "sections": 5,
+      "footnotes": 1,
+      "verified": false,
+      "dependencies": [
+        "04-critical-thinking-as-antivirus",
+        "09-reclaiming-individual-agency"
+      ]
+    },
+    {
+      "id": "11-good-people-bad-ideas",
+      "type": "chapter",
+      "label": "When Good People Believe Bad Ideas",
+      "part": 4,
       "status": "draft",
       "description": "",
-      "words": 57,
-      "sections": 1,
-      "footnotes": 1,
+      "words": 1365,
+      "sections": 6,
+      "footnotes": 11,
       "verified": false,
       "dependencies": []
     },
     {
       "id": "11-open-dialogue-and-constructive-debate",
       "type": "chapter",
-      "label": "11-open-dialogue-and-constructive-debate",
-      "part": 1,
+      "label": "11: Open Dialogue and Constructive Debate",
+      "part": 4,
       "status": "draft",
-      "description": "",
-      "words": 68,
-      "sections": 1,
+      "description": "Spaces for diverse opinions. The state of comedy and cancel culture. Say it by not saying it. Communicating truths without triggering ideological immune responses. Freire's problem-posing education.",
+      "words": 2071,
+      "sections": 6,
       "footnotes": 1,
       "verified": false,
-      "dependencies": []
+      "dependencies": [
+        "08-escaping-tribalism",
+        "10-intellectual-humility"
+      ]
     },
     {
       "id": "12-building-resilient-communities",
       "type": "chapter",
-      "label": "12-building-resilient-communities",
-      "part": 1,
+      "label": "12: Building Resilient Communities",
+      "part": 4,
+      "status": "draft",
+      "description": "Education from an early age. Civic engagement. Mutual aid. 'Don't consume, spend time with loved ones, help one another.' The 10 rules to be safe. How community itself is the strongest immunity.",
+      "words": 1764,
+      "sections": 5,
+      "footnotes": 1,
+      "verified": false,
+      "dependencies": [
+        "10-intellectual-humility",
+        "11-open-dialogue-and-constructive-debate"
+      ]
+    },
+    {
+      "id": "12-media-propaganda",
+      "type": "chapter",
+      "label": "Media, Propaganda, and the Manufacture of Reality",
+      "part": 4,
       "status": "draft",
       "description": "",
-      "words": 65,
-      "sections": 1,
-      "footnotes": 1,
+      "words": 1632,
+      "sections": 6,
+      "footnotes": 7,
       "verified": false,
       "dependencies": []
     },
     {
       "id": "13-conclusion",
       "type": "chapter",
-      "label": "13-conclusion",
-      "part": 1,
+      "label": "Conclusion: The Mind That Knows Itself Cannot Be Enslaved",
+      "part": 5,
       "status": "draft",
       "description": "",
-      "words": 63,
-      "sections": 1,
+      "words": 1307,
+      "sections": 5,
       "footnotes": 1,
       "verified": false,
       "dependencies": []
@@ -409,22 +592,599 @@
     {
       "id": "14-appendices",
       "type": "chapter",
-      "label": "14-appendices",
-      "part": 1,
+      "label": "Appendices: Practical Tools",
+      "part": 5,
       "status": "draft",
       "description": "",
-      "words": 54,
-      "sections": 1,
-      "footnotes": 1,
-      "verified": false,
+      "words": 1315,
+      "sections": 5,
+      "footnotes": 0,
+      "verified": {},
       "dependencies": []
     }
   ],
-  "edges": [],
+  "edges": [
+    {
+      "from": "00-introduction",
+      "to": "rohr",
+      "type": "cites",
+      "footnote": "FN-1",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "00-introduction",
+      "to": "jung-archetypes-collected-works",
+      "type": "cites",
+      "footnote": "FN-2",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "01-what-is-a-mind-virus",
+      "to": "rohr",
+      "type": "cites",
+      "footnote": "FN-1",
+      "pages": [
+        171
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "01-what-is-a-mind-virus",
+      "to": "jung-archetypes-collected-works",
+      "type": "cites",
+      "footnote": "FN-5",
+      "pages": [
+        18
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "01-what-is-a-mind-virus",
+      "to": "jung-archetypes-collected-works",
+      "type": "cites",
+      "footnote": "FN-6",
+      "pages": [
+        40
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "02-how-mind-viruses-spread",
+      "to": "kahneman---thinking-fast-and-slow",
+      "type": "cites",
+      "footnote": "FN-1",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "02-how-mind-viruses-spread",
+      "to": "kahneman---thinking-fast-and-slow",
+      "type": "cites",
+      "footnote": "FN-2",
+      "pages": [
+        19
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "02-how-mind-viruses-spread",
+      "to": "kahneman---thinking-fast-and-slow",
+      "type": "cites",
+      "footnote": "FN-3",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "02-how-mind-viruses-spread",
+      "to": "haidt---the-righteous-mind",
+      "type": "cites",
+      "footnote": "FN-4",
+      "pages": [
+        3
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "02-how-mind-viruses-spread",
+      "to": "chomsky-herman---manufacturing-consent",
+      "type": "cites",
+      "footnote": "FN-5",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "02-how-mind-viruses-spread",
+      "to": "zuboff---age-of-surveillance-capitalism",
+      "type": "cites",
+      "footnote": "FN-7",
+      "pages": [
+        266
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "02-how-mind-viruses-spread",
+      "to": "01-what-is-a-mind-virus",
+      "type": "depends_on"
+    },
+    {
+      "from": "03-symptoms-of-infection",
+      "to": "kahneman---thinking-fast-and-slow",
+      "type": "cites",
+      "footnote": "FN-1",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "03-symptoms-of-infection",
+      "to": "jung-archetypes-collected-works",
+      "type": "cites",
+      "footnote": "FN-2",
+      "pages": [
+        40
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "03-symptoms-of-infection",
+      "to": "kahneman---thinking-fast-and-slow",
+      "type": "cites",
+      "footnote": "FN-3",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "03-symptoms-of-infection",
+      "to": "rohr",
+      "type": "cites",
+      "footnote": "FN-4",
+      "pages": [
+        172
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "03-symptoms-of-infection",
+      "to": "jung-archetypes-collected-works",
+      "type": "cites",
+      "footnote": "FN-6",
+      "pages": [
+        40
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "03-symptoms-of-infection",
+      "to": "01-what-is-a-mind-virus",
+      "type": "depends_on"
+    },
+    {
+      "from": "03-symptoms-of-infection",
+      "to": "02-how-mind-viruses-spread",
+      "type": "depends_on"
+    },
+    {
+      "from": "04-critical-thinking-as-antivirus",
+      "to": "kahneman---thinking-fast-and-slow",
+      "type": "cites",
+      "footnote": "FN-1",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "04-critical-thinking-as-antivirus",
+      "to": "kahneman---thinking-fast-and-slow",
+      "type": "cites",
+      "footnote": "FN-2",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "04-critical-thinking-as-antivirus",
+      "to": "01-what-is-a-mind-virus",
+      "type": "depends_on"
+    },
+    {
+      "from": "04-critical-thinking-as-antivirus",
+      "to": "02-how-mind-viruses-spread",
+      "type": "depends_on"
+    },
+    {
+      "from": "04-critical-thinking-as-antivirus",
+      "to": "03-symptoms-of-infection",
+      "type": "depends_on"
+    },
+    {
+      "from": "05-emotional-awareness-and-detachment",
+      "to": "tolle---the-power-of-now",
+      "type": "cites",
+      "footnote": "FN-1",
+      "pages": [
+        15
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "05-emotional-awareness-and-detachment",
+      "to": "03-symptoms-of-infection",
+      "type": "depends_on"
+    },
+    {
+      "from": "05-emotional-awareness-and-detachment",
+      "to": "04-critical-thinking-as-antivirus",
+      "type": "depends_on"
+    },
+    {
+      "from": "06-recognizing-ideological-fantasies",
+      "to": "zizek-sublime-object",
+      "type": "cites",
+      "footnote": "FN-1",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "06-recognizing-ideological-fantasies",
+      "to": "arendt",
+      "type": "cites",
+      "footnote": "FN-2",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "06-recognizing-ideological-fantasies",
+      "to": "arendt",
+      "type": "cites",
+      "footnote": "FN-3",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "06-recognizing-ideological-fantasies",
+      "to": "arendt",
+      "type": "cites",
+      "footnote": "FN-4",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "06-recognizing-ideological-fantasies",
+      "to": "baudrillard---simulacra-and-simulation",
+      "type": "cites",
+      "footnote": "FN-5",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "06-recognizing-ideological-fantasies",
+      "to": "04-critical-thinking-as-antivirus",
+      "type": "depends_on"
+    },
+    {
+      "from": "06-recognizing-ideological-fantasies",
+      "to": "05-emotional-awareness-and-detachment",
+      "type": "depends_on"
+    },
+    {
+      "from": "07-media-literacy-in-the-digital-age",
+      "to": "chomsky-herman---manufacturing-consent",
+      "type": "cites",
+      "footnote": "FN-1",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "07-media-literacy-in-the-digital-age",
+      "to": "zuboff---age-of-surveillance-capitalism",
+      "type": "cites",
+      "footnote": "FN-2",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "07-media-literacy-in-the-digital-age",
+      "to": "02-how-mind-viruses-spread",
+      "type": "depends_on"
+    },
+    {
+      "from": "07-media-literacy-in-the-digital-age",
+      "to": "04-critical-thinking-as-antivirus",
+      "type": "depends_on"
+    },
+    {
+      "from": "07-social-media-loop",
+      "to": "wu-attention-merchants",
+      "type": "cites",
+      "footnote": "FN-5",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "07-social-media-loop",
+      "to": "zuboff---age-of-surveillance-capitalism",
+      "type": "cites",
+      "footnote": "FN-6",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "07-social-media-loop",
+      "to": "haidt---the-righteous-mind",
+      "type": "cites",
+      "footnote": "FN-8",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "07-social-media-loop",
+      "to": "chomsky-herman---manufacturing-consent",
+      "type": "cites",
+      "footnote": "FN-12",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "08-attention-economy",
+      "to": "wu-attention-merchants",
+      "type": "cites",
+      "footnote": "FN-3",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "08-attention-economy",
+      "to": "zuboff---age-of-surveillance-capitalism",
+      "type": "cites",
+      "footnote": "FN-9",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "08-escaping-tribalism",
+      "to": "haidt---the-righteous-mind",
+      "type": "cites",
+      "footnote": "FN-1",
+      "pages": [
+        3
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "08-escaping-tribalism",
+      "to": "kahneman---thinking-fast-and-slow",
+      "type": "cites",
+      "footnote": "FN-3",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "08-escaping-tribalism",
+      "to": "02-how-mind-viruses-spread",
+      "type": "depends_on"
+    },
+    {
+      "from": "08-escaping-tribalism",
+      "to": "05-emotional-awareness-and-detachment",
+      "type": "depends_on"
+    },
+    {
+      "from": "09-reclaiming-individual-agency",
+      "to": "nietzsche---the-antichrist",
+      "type": "cites",
+      "footnote": "FN-2",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "09-reclaiming-individual-agency",
+      "to": "05-emotional-awareness-and-detachment",
+      "type": "depends_on"
+    },
+    {
+      "from": "09-reclaiming-individual-agency",
+      "to": "08-escaping-tribalism",
+      "type": "depends_on"
+    },
+    {
+      "from": "09-surveillance-apparatus",
+      "to": "zuboff---age-of-surveillance-capitalism",
+      "type": "cites",
+      "footnote": "FN-2",
+      "pages": [
+        8
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "09-surveillance-apparatus",
+      "to": "zuboff---age-of-surveillance-capitalism",
+      "type": "cites",
+      "footnote": "FN-3",
+      "pages": [
+        15
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "09-surveillance-apparatus",
+      "to": "zuboff---age-of-surveillance-capitalism",
+      "type": "cites",
+      "footnote": "FN-4",
+      "pages": [
+        352
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "09-surveillance-apparatus",
+      "to": "chomsky-herman---manufacturing-consent",
+      "type": "cites",
+      "footnote": "FN-7",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "09-surveillance-apparatus",
+      "to": "zuboff---age-of-surveillance-capitalism",
+      "type": "cites",
+      "footnote": "FN-9",
+      "pages": [
+        376
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "10-economic-mind-viruses",
+      "to": "piketty-capital-21st",
+      "type": "cites",
+      "footnote": "FN-5",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "10-economic-mind-viruses",
+      "to": "rohr",
+      "type": "cites",
+      "footnote": "FN-6",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "10-intellectual-humility",
+      "to": "kahneman---thinking-fast-and-slow",
+      "type": "cites",
+      "footnote": "FN-1",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "10-intellectual-humility",
+      "to": "04-critical-thinking-as-antivirus",
+      "type": "depends_on"
+    },
+    {
+      "from": "10-intellectual-humility",
+      "to": "09-reclaiming-individual-agency",
+      "type": "depends_on"
+    },
+    {
+      "from": "11-good-people-bad-ideas",
+      "to": "haidt---the-righteous-mind",
+      "type": "cites",
+      "footnote": "FN-2",
+      "pages": [
+        25
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "11-good-people-bad-ideas",
+      "to": "haidt---the-righteous-mind",
+      "type": "cites",
+      "footnote": "FN-5",
+      "pages": [
+        313
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "11-good-people-bad-ideas",
+      "to": "baudrillard---simulacra-and-simulation",
+      "type": "cites",
+      "footnote": "FN-7",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "11-good-people-bad-ideas",
+      "to": "zizek-sublime-object",
+      "type": "cites",
+      "footnote": "FN-8",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "11-good-people-bad-ideas",
+      "to": "kahneman---thinking-fast-and-slow",
+      "type": "cites",
+      "footnote": "FN-10",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "11-good-people-bad-ideas",
+      "to": "tolle---the-power-of-now",
+      "type": "cites",
+      "footnote": "FN-11",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "11-open-dialogue-and-constructive-debate",
+      "to": "haidt---the-righteous-mind",
+      "type": "cites",
+      "footnote": "FN-1",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "11-open-dialogue-and-constructive-debate",
+      "to": "08-escaping-tribalism",
+      "type": "depends_on"
+    },
+    {
+      "from": "11-open-dialogue-and-constructive-debate",
+      "to": "10-intellectual-humility",
+      "type": "depends_on"
+    },
+    {
+      "from": "12-building-resilient-communities",
+      "to": "10-intellectual-humility",
+      "type": "depends_on"
+    },
+    {
+      "from": "12-building-resilient-communities",
+      "to": "11-open-dialogue-and-constructive-debate",
+      "type": "depends_on"
+    },
+    {
+      "from": "12-media-propaganda",
+      "to": "chomsky-herman---manufacturing-consent",
+      "type": "cites",
+      "footnote": "FN-2",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "12-media-propaganda",
+      "to": "baudrillard---simulacra-and-simulation",
+      "type": "cites",
+      "footnote": "FN-3",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "12-media-propaganda",
+      "to": "baudrillard---simulacra-and-simulation",
+      "type": "cites",
+      "footnote": "FN-4",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "12-media-propaganda",
+      "to": "arendt",
+      "type": "cites",
+      "footnote": "FN-7",
+      "pages": [],
+      "verified": "unverified"
+    }
+  ],
   "stats": {
-    "total_chapters": 0,
-    "total_footnotes": 15,
-    "verified_claims": 0,
-    "unverified_claims": 15
+    "total_chapters": 21,
+    "total_footnotes": 119,
+    "verified_claims": 19,
+    "unverified_claims": 100
   }
 }
