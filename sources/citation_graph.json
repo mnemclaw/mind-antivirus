@@ -89,6 +89,14 @@
       "words": 0
     },
     {
+      "id": "debord-spectacle",
+      "type": "source",
+      "label": "The Society of the Spectacle",
+      "author": "Guy Debord",
+      "pages": 119,
+      "words": 0
+    },
+    {
       "id": "feuerbach-essence-christianity",
       "type": "source",
       "label": "The Essence of Christianity",
@@ -177,6 +185,14 @@
       "words": 0
     },
     {
+      "id": "luhmann-mass-media",
+      "type": "source",
+      "label": "The Reality of the Mass Media",
+      "author": "Niklas Luhmann",
+      "pages": 160,
+      "words": 0
+    },
+    {
       "id": "malcolm-x-autobiography",
       "type": "source",
       "label": "malcolm-x-autobiography",
@@ -190,6 +206,14 @@
       "label": "Conjectures of a Guilty Bystander",
       "author": "Thomas Merton",
       "pages": 362,
+      "words": 0
+    },
+    {
+      "id": "metzinger-ego-tunnel",
+      "type": "source",
+      "label": "The Ego Tunnel",
+      "author": "Thomas Metzinger",
+      "pages": 296,
       "words": 0
     },
     {
@@ -401,9 +425,9 @@
       "part": 2,
       "status": "draft",
       "description": "How emotions cloud judgment. Mindfulness. Detaching identity from beliefs. The five-minute diagnostic test. Why people cling to mind viruses because they cannot bear the void.",
-      "words": 2091,
-      "sections": 5,
-      "footnotes": 2,
+      "words": 2791,
+      "sections": 6,
+      "footnotes": 5,
       "verified": false,
       "dependencies": [
         "03-symptoms-of-infection",
@@ -452,6 +476,19 @@
       "words": 1361,
       "sections": 7,
       "footnotes": 13,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "07b-spectacle",
+      "type": "chapter",
+      "label": "The Spectacle Is Not a Conspiracy",
+      "part": 3,
+      "status": "draft",
+      "description": "",
+      "words": 1467,
+      "sections": 6,
+      "footnotes": 9,
       "verified": false,
       "dependencies": []
     },
@@ -607,7 +644,7 @@
       "part": 4,
       "status": "draft",
       "description": "",
-      "words": 1632,
+      "words": 2064,
       "sections": 6,
       "footnotes": 7,
       "verified": false,
@@ -845,6 +882,30 @@
     },
     {
       "from": "05-emotional-awareness-and-detachment",
+      "to": "merton-conjectures",
+      "type": "cites",
+      "footnote": "FN-3",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "05-emotional-awareness-and-detachment",
+      "to": "metzinger-ego-tunnel",
+      "type": "cites",
+      "footnote": "FN-4",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "05-emotional-awareness-and-detachment",
+      "to": "metzinger-ego-tunnel",
+      "type": "cites",
+      "footnote": "FN-5",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "05-emotional-awareness-and-detachment",
       "to": "03-symptoms-of-infection",
       "type": "depends_on"
     },
@@ -958,6 +1019,72 @@
       "to": "chomsky-herman---manufacturing-consent",
       "type": "cites",
       "footnote": "FN-12",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "07b-spectacle",
+      "to": "debord-spectacle",
+      "type": "cites",
+      "footnote": "FN-1",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "07b-spectacle",
+      "to": "debord-spectacle",
+      "type": "cites",
+      "footnote": "FN-2",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "07b-spectacle",
+      "to": "debord-spectacle",
+      "type": "cites",
+      "footnote": "FN-3",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "07b-spectacle",
+      "to": "debord-spectacle",
+      "type": "cites",
+      "footnote": "FN-4",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "07b-spectacle",
+      "to": "debord-spectacle",
+      "type": "cites",
+      "footnote": "FN-5",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "07b-spectacle",
+      "to": "debord-spectacle",
+      "type": "cites",
+      "footnote": "FN-6",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "07b-spectacle",
+      "to": "luhmann-mass-media",
+      "type": "cites",
+      "footnote": "FN-7",
+      "pages": [
+        11
+      ],
+      "verified": "verified"
+    },
+    {
+      "from": "07b-spectacle",
+      "to": "debord-spectacle",
+      "type": "cites",
+      "footnote": "FN-8",
       "pages": [],
       "verified": "unverified"
     },
@@ -1219,9 +1346,9 @@
     }
   ],
   "stats": {
-    "total_chapters": 22,
-    "total_footnotes": 131,
-    "verified_claims": 19,
-    "unverified_claims": 112
+    "total_chapters": 23,
+    "total_footnotes": 143,
+    "verified_claims": 20,
+    "unverified_claims": 123
   }
 }

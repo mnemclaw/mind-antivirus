@@ -115,6 +115,16 @@ sources:
     format: PDF 1.4
     key_passages: {}
     used_in_chapters: []
+  debord-spectacle:
+    title: The Society of the Spectacle
+    author: Guy Debord
+    year: 1967
+    pages: 119
+    words: 34040
+    source_file: ''
+    format: pdf
+    key_passages: {}
+    used_in_chapters: []
   feuerbach-essence-christianity:
     title: The Essence of Christianity
     author: Ludwig Feuerbach
@@ -228,6 +238,16 @@ sources:
     format: PDF 1.5
     key_passages: {}
     used_in_chapters: []
+  luhmann-mass-media:
+    title: The Reality of the Mass Media
+    author: Niklas Luhmann
+    year: 1996
+    pages: 160
+    words: 57773
+    source_file: ''
+    format: pdf
+    key_passages: {}
+    used_in_chapters: []
   malcolm-x-autobiography:
     title: malcolm-x-autobiography
     author: Unknown
@@ -244,6 +264,16 @@ sources:
     year: 2013
     pages: 362
     words: 127180
+    source_file: ''
+    format: pdf
+    key_passages: {}
+    used_in_chapters: []
+  metzinger-ego-tunnel:
+    title: The Ego Tunnel
+    author: Thomas Metzinger
+    year: 2009
+    pages: 296
+    words: 94582
     source_file: ''
     format: pdf
     key_passages: {}
@@ -421,6 +451,6 @@ sources:
     key_passages: {}
     used_in_chapters: []
 stats:
-  total: 40
-  total_pages: 8318
-  total_words: 4359655
+  total: 43
+  total_pages: 8893
+  total_words: 4546050
