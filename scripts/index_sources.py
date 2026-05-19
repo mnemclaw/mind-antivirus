@@ -21,9 +21,18 @@ def build_index(sources_dir: str = "sources/extracted", output: str = "sources/i
         
         full_text_path = source_dir / "full.txt"
         words = 0
+        source_format = meta.get("format", "unknown")
+        
+        # Try full.txt first (PDFs), then full.md (EPUB conversions)
         if full_text_path.exists():
             full_text = full_text_path.read_text()
             words = len(full_text.split())
+        else:
+            md_path = source_dir / "full.md"
+            if md_path.exists():
+                full_text = md_path.read_text()
+                words = len(full_text.split())
+                source_format = source_format or "EPUB → Markdown"
         
         index["sources"][source_id] = {
             "title": meta.get("title", source_id),
@@ -32,6 +41,7 @@ def build_index(sources_dir: str = "sources/extracted", output: str = "sources/i
             "pages": meta.get("pages", 0),
             "words": words,
             "source_file": meta.get("source_file", ""),
+            "format": meta.get("format", "unknown"),
             "key_passages": {},  # populated manually or by indexer agent
             "used_in_chapters": [],
         }

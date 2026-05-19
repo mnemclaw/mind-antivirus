@@ -1,6 +1,22 @@
 {
   "nodes": [
     {
+      "id": "alter-irresistible",
+      "type": "source",
+      "label": "alter-irresistible",
+      "author": "Unknown",
+      "pages": 0,
+      "words": 0
+    },
+    {
+      "id": "arendt",
+      "type": "source",
+      "label": "Hannah Arendt - The Origins of Totalitarianism",
+      "author": "Unknown",
+      "pages": 0,
+      "words": 0
+    },
+    {
       "id": "baudrillard---simulacra-and-simulation",
       "type": "source",
       "label": "Microsoft Word - Baudrillard, Jean - Simulacra And Simulation.txt",
@@ -22,6 +38,14 @@
       "label": "Internet Archive: Page Not Found",
       "author": "",
       "pages": 6,
+      "words": 0
+    },
+    {
+      "id": "dalai",
+      "type": "source",
+      "label": "Beyond religion - ethics for a whole world -- His Holiness Tenzin Gyatso the XIV Dalai Lama -- 64095th, None, PT, 2011 -- Mariner Books - Houghton -- isbn13 9780547636351 -- 56a64de56fbca55d912658a60e9b0fb6 -- Anna’s Archive",
+      "author": "Unknown",
+      "pages": 0,
       "words": 0
     },
     {
@@ -81,11 +105,27 @@
       "words": 0
     },
     {
+      "id": "kropotkin",
+      "type": "source",
+      "label": "Mutual Aid; a factor of evolution -- kniaz Petr Alekseevich Kropotkin -- 90b5c52cdccec27676842809f27d71db -- Anna’s Archive",
+      "author": "Unknown",
+      "pages": 0,
+      "words": 0
+    },
+    {
       "id": "lao-tzu---tao-te-ching",
       "type": "source",
       "label": "",
       "author": "",
       "pages": 82,
+      "words": 0
+    },
+    {
+      "id": "morozov-net-delusion",
+      "type": "source",
+      "label": "morozov-net-delusion",
+      "author": "Unknown",
+      "pages": 0,
       "words": 0
     },
     {
@@ -105,6 +145,14 @@
       "words": 0
     },
     {
+      "id": "piketty-capital-21st",
+      "type": "source",
+      "label": "Capital in the Twenty-First Century",
+      "author": "Thomas Piketty",
+      "pages": null,
+      "words": 0
+    },
+    {
       "id": "pope-francis---laudato-si",
       "type": "source",
       "label": "",
@@ -118,6 +166,22 @@
       "label": "",
       "author": "",
       "pages": 920,
+      "words": 0
+    },
+    {
+      "id": "rohr",
+      "type": "source",
+      "label": "The Universal Christ - How a Forgotten Reality Can Change -- Jesus Christ_;Rohr, Richard -- Lightning Source Inc_ (Tier 3), London, 2019 -- isbn13 9780281078615 -- 34ad1391a2392eca9a816c65d843db31 -- Anna’s Archive",
+      "author": "Unknown",
+      "pages": 0,
+      "words": 0
+    },
+    {
+      "id": "rumi",
+      "type": "source",
+      "label": "Selected Poems of Rumi (Dover Thrift Editions- Poetry) -- Jalālu'l-Dīn Rūmī; translated from the Persian with -- 2014;2001 -- INscribe -- isbn13 9780486153735 -- 76f872a0336d1ce0d3aea730c4a6c960 -- Anna’s Archive",
+      "author": "Unknown",
+      "pages": 0,
       "words": 0
     },
     {
@@ -142,6 +206,14 @@
       "label": "Basic writings",
       "author": "Zhuangzi",
       "pages": 180,
+      "words": 0
+    },
+    {
+      "id": "zizek-sublime-object",
+      "type": "source",
+      "label": "The Sublime Object of Ideology",
+      "author": "Slavoj Žižek",
+      "pages": null,
       "words": 0
     },
     {

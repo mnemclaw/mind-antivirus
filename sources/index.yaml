@@ -1,4 +1,24 @@
 sources:
+  alter-irresistible:
+    title: alter-irresistible
+    author: Unknown
+    year: null
+    pages: 0
+    words: 11772
+    source_file: ''
+    format: EPUB → Markdown (pandoc/zipfile)
+    key_passages: {}
+    used_in_chapters: []
+  arendt:
+    title: Hannah Arendt - The Origins of Totalitarianism
+    author: Unknown
+    year: null
+    pages: 0
+    words: 566
+    source_file: /Users/mnemclaw/Downloads/Hannah Arendt - The Origins of Totalitarianism.epub
+    format: EPUB → Markdown (pandoc)
+    key_passages: {}
+    used_in_chapters: []
   baudrillard---simulacra-and-simulation:
     title: Microsoft Word - Baudrillard, Jean - Simulacra And Simulation.txt
     author: kava
@@ -6,6 +26,7 @@ sources:
     pages: 159
     words: 57964
     source_file: /Users/mnemclaw/stop-evil-sources/Baudrillard - Simulacra and Simulation.pdf
+    format: PDF 1.3
     key_passages: {}
     used_in_chapters: []
   chomsky-herman---manufacturing-consent:
@@ -16,6 +37,7 @@ sources:
     words: 205937
     source_file: /Users/mnemclaw/stop-evil-sources/Chomsky-Herman - Manufacturing
       Consent.pdf
+    format: PDF 1.4
     key_passages: {}
     used_in_chapters: []
   cloud-of-unknowing:
@@ -25,6 +47,22 @@ sources:
     pages: 6
     words: 470
     source_file: /Users/mnemclaw/stop-evil-sources/Cloud of Unknowing.pdf
+    format: HTML5
+    key_passages: {}
+    used_in_chapters: []
+  dalai:
+    title: Beyond religion - ethics for a whole world -- His Holiness Tenzin Gyatso
+      the XIV Dalai Lama -- 64095th, None, PT, 2011 -- Mariner Books - Houghton --
+      isbn13 9780547636351 -- 56a64de56fbca55d912658a60e9b0fb6 -- Anna’s Archive
+    author: Unknown
+    year: null
+    pages: 0
+    words: 49002
+    source_file: /Users/mnemclaw/Downloads/Beyond religion - ethics for a whole world
+      -- His Holiness Tenzin Gyatso the XIV Dalai Lama -- 64095th, None, PT, 2011
+      -- Mariner Books - Houghton -- isbn13 9780547636351 -- 56a64de56fbca55d912658a60e9b0fb6
+      -- Anna’s Archive.epub
+    format: EPUB → Markdown (pandoc)
     key_passages: {}
     used_in_chapters: []
   dawkins---the-selfish-gene:
@@ -34,6 +72,7 @@ sources:
     pages: 236
     words: 118307
     source_file: /Users/mnemclaw/stop-evil-sources/Dawkins - The Selfish Gene.pdf
+    format: PDF 1.4
     key_passages: {}
     used_in_chapters: []
   freud---future-of-an-illusion:
@@ -43,6 +82,7 @@ sources:
     pages: 69
     words: 23565
     source_file: /Users/mnemclaw/stop-evil-sources/Freud - Future of an Illusion.pdf
+    format: PDF 1.6
     key_passages: {}
     used_in_chapters: []
   haidt---the-righteous-mind:
@@ -52,6 +92,7 @@ sources:
     pages: 515
     words: 139482
     source_file: /Users/mnemclaw/stop-evil-sources/Haidt - The Righteous Mind.pdf
+    format: PDF 1.4
     key_passages: {}
     used_in_chapters: []
   huxley---the-perennial-philosophy:
@@ -61,6 +102,7 @@ sources:
     pages: 370
     words: 0
     source_file: /Users/mnemclaw/stop-evil-sources/Huxley - The Perennial Philosophy.pdf
+    format: PDF 1.4
     key_passages: {}
     used_in_chapters: []
   kahneman---thinking-fast-and-slow:
@@ -70,6 +112,7 @@ sources:
     pages: 533
     words: 192149
     source_file: /Users/mnemclaw/stop-evil-sources/Kahneman - Thinking Fast and Slow.pdf
+    format: PDF 1.3
     key_passages: {}
     used_in_chapters: []
   kimmerer---braiding-sweetgrass:
@@ -80,6 +123,7 @@ sources:
     pages: 409
     words: 142572
     source_file: /Users/mnemclaw/stop-evil-sources/Kimmerer - Braiding Sweetgrass.pdf
+    format: PDF 1.6
     key_passages: {}
     used_in_chapters: []
   klein---the-shock-doctrine:
@@ -89,6 +133,19 @@ sources:
     pages: 565
     words: 241765
     source_file: /Users/mnemclaw/stop-evil-sources/Klein - The Shock Doctrine.pdf
+    format: PDF 1.6
+    key_passages: {}
+    used_in_chapters: []
+  kropotkin:
+    title: Mutual Aid; a factor of evolution -- kniaz Petr Alekseevich Kropotkin --
+      90b5c52cdccec27676842809f27d71db -- Anna’s Archive
+    author: Unknown
+    year: null
+    pages: 0
+    words: 9
+    source_file: /Users/mnemclaw/Downloads/Mutual Aid; a factor of evolution -- kniaz
+      Petr Alekseevich Kropotkin -- 90b5c52cdccec27676842809f27d71db -- Anna’s Archive.epub
+    format: EPUB → Markdown (pandoc)
     key_passages: {}
     used_in_chapters: []
   lao-tzu---tao-te-ching:
@@ -98,6 +155,17 @@ sources:
     pages: 82
     words: 6855
     source_file: /Users/mnemclaw/stop-evil-sources/Lao Tzu - Tao Te Ching.pdf
+    format: PDF 1.5
+    key_passages: {}
+    used_in_chapters: []
+  morozov-net-delusion:
+    title: morozov-net-delusion
+    author: Unknown
+    year: null
+    pages: 0
+    words: 16171
+    source_file: ''
+    format: EPUB → Markdown (pandoc/zipfile)
     key_passages: {}
     used_in_chapters: []
   nietzsche---the-antichrist:
@@ -108,6 +176,7 @@ sources:
     pages: 386
     words: 86249
     source_file: /Users/mnemclaw/stop-evil-sources/Nietzsche - The Antichrist.pdf
+    format: PDF 1.5
     key_passages: {}
     used_in_chapters: []
   patanjali---yoga-sutras-(vivekananda):
@@ -117,6 +186,7 @@ sources:
     pages: 6
     words: 470
     source_file: /Users/mnemclaw/stop-evil-sources/Patanjali - Yoga Sutras (Vivekananda).pdf
+    format: HTML5
     key_passages: {}
     used_in_chapters: []
   piketty-capital-21st:
@@ -124,8 +194,9 @@ sources:
     author: Thomas Piketty
     year: 2014
     pages: null
-    words: 0
+    words: 265809
     source_file: ~/Downloads/Capital in the Twenty-First Century.epub
+    format: EPUB → Markdown (pandoc)
     key_passages: {}
     used_in_chapters: []
   pope-francis---laudato-si:
@@ -135,6 +206,7 @@ sources:
     pages: 192
     words: 45237
     source_file: /Users/mnemclaw/stop-evil-sources/Pope Francis - Laudato Si.pdf
+    format: PDF 1.4
     key_passages: {}
     used_in_chapters: []
   project-2025---mandate-for-leadership:
@@ -144,6 +216,37 @@ sources:
     pages: 920
     words: 347632
     source_file: /Users/mnemclaw/stop-evil-sources/Project 2025 - Mandate for Leadership.pdf
+    format: PDF 1.4
+    key_passages: {}
+    used_in_chapters: []
+  rohr:
+    title: The Universal Christ - How a Forgotten Reality Can Change -- Jesus Christ_;Rohr,
+      Richard -- Lightning Source Inc_ (Tier 3), London, 2019 -- isbn13 9780281078615
+      -- 34ad1391a2392eca9a816c65d843db31 -- Anna’s Archive
+    author: Unknown
+    year: null
+    pages: 0
+    words: 72610
+    source_file: /Users/mnemclaw/Downloads/The Universal Christ - How a Forgotten
+      Reality Can Change -- Jesus Christ_;Rohr, Richard -- Lightning Source Inc_ (Tier
+      3), London, 2019 -- isbn13 9780281078615 -- 34ad1391a2392eca9a816c65d843db31
+      -- Anna’s Archive.epub
+    format: EPUB → Markdown (pandoc)
+    key_passages: {}
+    used_in_chapters: []
+  rumi:
+    title: Selected Poems of Rumi (Dover Thrift Editions- Poetry) -- Jalālu'l-Dīn
+      Rūmī; translated from the Persian with -- 2014;2001 -- INscribe -- isbn13
+      9780486153735 -- 76f872a0336d1ce0d3aea730c4a6c960 -- Anna’s Archive
+    author: Unknown
+    year: null
+    pages: 0
+    words: 36799
+    source_file: /Users/mnemclaw/Downloads/Selected Poems of Rumi (Dover Thrift Editions-
+      Poetry) -- Jalālu'l-Dīn Rūmī; translated from the Persian with -- 2014;2001
+      -- INscribe -- isbn13 9780486153735 -- 76f872a0336d1ce0d3aea730c4a6c960 -- Anna’s
+      Archive.epub
+    format: EPUB → Markdown (pandoc)
     key_passages: {}
     used_in_chapters: []
   tolle---the-power-of-now:
@@ -153,6 +256,7 @@ sources:
     pages: 216
     words: 62684
     source_file: /Users/mnemclaw/stop-evil-sources/Tolle - The Power of Now.pdf
+    format: PDF 1.4
     key_passages: {}
     used_in_chapters: []
   tolstoy---kingdom-of-god-is-within-you:
@@ -163,6 +267,7 @@ sources:
     words: 120793
     source_file: /Users/mnemclaw/stop-evil-sources/Tolstoy - Kingdom of God Is Within
       You.pdf
+    format: PDF 1.4
     key_passages: {}
     used_in_chapters: []
   zhuangzi---basic-writings-(watson):
@@ -172,6 +277,7 @@ sources:
     pages: 180
     words: 51800
     source_file: /Users/mnemclaw/stop-evil-sources/Zhuangzi - Basic Writings (Watson).pdf
+    format: PDF 1.5
     key_passages: {}
     used_in_chapters: []
   zizek-sublime-object:
@@ -179,8 +285,9 @@ sources:
     author: Slavoj Žižek
     year: 1989
     pages: null
-    words: 0
+    words: 105801
     source_file: ~/Downloads/The Sublime Object of Ideology.epub
+    format: EPUB → Markdown (pandoc)
     key_passages: {}
     used_in_chapters: []
   zuboff---age-of-surveillance-capitalism:
@@ -190,9 +297,10 @@ sources:
     pages: 478
     words: 248331
     source_file: /Users/mnemclaw/stop-evil-sources/Zuboff - Age of Surveillance Capitalism.pdf
+    format: PDF 1.4
     key_passages: {}
     used_in_chapters: []
 stats:
-  total: 21
+  total: 28
   total_pages: 6196
-  total_words: 2092262
+  total_words: 2650801
