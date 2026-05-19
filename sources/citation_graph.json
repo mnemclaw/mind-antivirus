@@ -281,6 +281,14 @@
       "words": 0
     },
     {
+      "id": "rosa-resonance",
+      "type": "source",
+      "label": "Resonance: A Sociology of Our Relationship to the World",
+      "author": "Hartmut Rosa",
+      "pages": 0,
+      "words": 0
+    },
+    {
       "id": "rumi",
       "type": "source",
       "label": "Selected Poems of Rumi (Dover Thrift Editions- Poetry) -- Jalālu'l-Dīn Rūmī; translated from the Persian with -- 2014;2001 -- INscribe -- isbn13 9780486153735 -- 76f872a0336d1ce0d3aea730c4a6c960 -- Anna’s Archive",
@@ -531,6 +539,19 @@
       "words": 1971,
       "sections": 6,
       "footnotes": 12,
+      "verified": false,
+      "dependencies": []
+    },
+    {
+      "id": "08c-acceleration-and-resonance",
+      "type": "chapter",
+      "label": "Acceleration and Resonance",
+      "part": 3,
+      "status": "draft",
+      "description": "",
+      "words": 1448,
+      "sections": 6,
+      "footnotes": 2,
       "verified": false,
       "dependencies": []
     },
@@ -1133,6 +1154,22 @@
       "type": "depends_on"
     },
     {
+      "from": "08c-acceleration-and-resonance",
+      "to": "rosa-resonance",
+      "type": "cites",
+      "footnote": "FN-1",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
+      "from": "08c-acceleration-and-resonance",
+      "to": "rosa-resonance",
+      "type": "cites",
+      "footnote": "FN-2",
+      "pages": [],
+      "verified": "unverified"
+    },
+    {
       "from": "09-reclaiming-individual-agency",
       "to": "nietzsche---the-antichrist",
       "type": "cites",
@@ -1346,9 +1383,9 @@
     }
   ],
   "stats": {
-    "total_chapters": 23,
-    "total_footnotes": 143,
+    "total_chapters": 24,
+    "total_footnotes": 145,
     "verified_claims": 20,
-    "unverified_claims": 123
+    "unverified_claims": 125
   }
 }

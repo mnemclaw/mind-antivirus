@@ -364,6 +364,16 @@ sources:
     format: EPUB → Markdown (pandoc)
     key_passages: {}
     used_in_chapters: []
+  rosa-resonance:
+    title: 'Resonance: A Sociology of Our Relationship to the World'
+    author: Hartmut Rosa
+    year: 2019
+    pages: 0
+    words: 231767
+    source_file: ''
+    format: epub
+    key_passages: {}
+    used_in_chapters: []
   rumi:
     title: Selected Poems of Rumi (Dover Thrift Editions- Poetry) -- Jalālu'l-Dīn
       Rūmī; translated from the Persian with -- 2014;2001 -- INscribe -- isbn13
@@ -451,6 +461,6 @@ sources:
     key_passages: {}
     used_in_chapters: []
 stats:
-  total: 43
+  total: 44
   total_pages: 8893
-  total_words: 4546050
+  total_words: 4777817

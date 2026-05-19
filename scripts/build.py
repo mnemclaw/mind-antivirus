@@ -29,6 +29,7 @@ CHAPTER_ORDER = [
     "07b-spectacle",
     "08-attention-economy",
     "08b-the-machine-is-not-the-enemy",
+    "08c-acceleration-and-resonance",
     "09-surveillance-apparatus",
     "10-economic-mind-viruses",
     "11-good-people-bad-ideas",
@@ -99,7 +100,7 @@ def build_manuscript(chapters_dir="chapters", output_dir="build", formats=None):
     
     # Assemble manuscript with part dividers
     manuscript_parts = [
-        "# Mind Antivirus\n\n*A book. Treating prose like code.*\n\n---\n\n## Table of Contents\n\n"
+        "# Mind Antivirus\n\n*Save Yourself, Then Save the Others*\n\nF.O. & Ikarus\n\n---\n\n## Table of Contents\n\n"
     ]
     
     # TOC
