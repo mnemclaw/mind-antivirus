@@ -238,6 +238,16 @@ sources:
     format: PDF 1.5
     key_passages: {}
     used_in_chapters: []
+  lippmann-public-opinion:
+    title: Public Opinion
+    author: Walter Lippmann
+    year: 1922
+    pages: 0
+    words: 497
+    source_file: ''
+    format: .pdf
+    key_passages: {}
+    used_in_chapters: []
   luhmann-mass-media:
     title: The Reality of the Mass Media
     author: Niklas Luhmann
@@ -307,6 +317,16 @@ sources:
     words: 86249
     source_file: /Users/mnemclaw/stop-evil-sources/Nietzsche - The Antichrist.pdf
     format: PDF 1.5
+    key_passages: {}
+    used_in_chapters: []
+  orwell-nineteen-eighty-four:
+    title: Nineteen Eighty-Four
+    author: George Orwell
+    year: 1949
+    pages: 0
+    words: 469
+    source_file: ''
+    format: .pdf
     key_passages: {}
     used_in_chapters: []
   patanjali---yoga-sutras-(vivekananda):
@@ -461,6 +481,6 @@ sources:
     key_passages: {}
     used_in_chapters: []
 stats:
-  total: 44
+  total: 46
   total_pages: 8893
-  total_words: 4777817
+  total_words: 4778783

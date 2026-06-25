@@ -33,9 +33,9 @@ A healthy mind encounters a challenge to its beliefs with at least a flicker of 
 
 An infected mind does not have this response. It experiences disagreement as a *threat*. The emotional reaction arrives before any cognitive processing. The heartbeat accelerates. The jaw tightens. The reply comes quickly — not to understand, but to *defend*. The goal is not to discover truth but to protect the meme.
 
-This is not a character flaw. It is a predictable consequence of identity fusion. When your beliefs become the foundation of who you are, an attack on the belief registers neurologically as an attack on the self. Your brain's threat-detection systems — the same ones that activate when you face physical danger — fire in response to a contradictory argument[^1]. You are not being stubborn. You are being *defended* — by systems designed to keep you alive, now repurposed to keep a meme alive instead.
+This is not a character flaw. It is a predictable consequence of identity fusion. When your beliefs become the foundation of who you are, an attack on the belief registers neurologically as an attack on the self. Your brain's threat-detection systems — the same ones that activate when you face physical danger — fire in response to a contradictory argument[@kahneman2011, p. 19-24]. You are not being stubborn. You are being *defended* — by systems designed to keep you alive, now repurposed to keep a meme alive instead.
 
-Carl Jung described this state with clinical precision. When an archetype — a primordial pattern from the collective unconscious — takes hold of a person, he wrote, the result is "possession." Not supernatural, but psychological: the loss of the capacity for independent thought. "The wall is broken down," Jung wrote, "and gives way to possession."[^2] The possessed person does not know they are possessed. They feel *more* certain, *more* alive, *more* purposeful than ever before. The meme does not announce its arrival. It feels like clarity.
+Carl Jung described this state with clinical precision. When an archetype — a primordial pattern from the collective unconscious — takes hold of a person, he wrote, the result is "possession." Not supernatural, but psychological: the loss of the capacity for independent thought. "The wall is broken down," Jung wrote, "and gives way to possession."[@jung1959, p. 40] The possessed person does not know they are possessed. They feel *more* certain, *more* alive, *more* purposeful than ever before. The meme does not announce its arrival. It feels like clarity.
 
 The test is simple. Ask yourself: *When was the last time I changed my mind about something important?* Not a minor preference — not a restaurant you used to dislike — but a significant belief about how the world works, about who is good and who is evil, about what should be done and why. If the answer is "years ago" or "I can't remember," you are almost certainly carrying an infection. Genuine thinking produces change. Certainty that never wavers is not conviction. It is captivity.
 
@@ -49,7 +49,7 @@ The test is simple. Ask yourself: *When was the last time I changed my mind abou
 
 The real world is complex. Every event has multiple causes. Every conflict has legitimate grievances on more than one side. Every system involves trade-offs that no slogan can capture. Understanding reality requires holding contradictions in your mind simultaneously — acknowledging that good people can support bad policies, that bad systems can produce good outcomes, that your enemies are human and your allies are flawed.
 
-This is cognitively expensive. It requires System 2 — the slow, effortful, analytical mode of thought that Kahneman identified. And System 2, as Kahneman demonstrated, is *lazy*. It conserves energy. It delegates to System 1 whenever possible[^3].
+This is cognitively expensive. It requires System 2 — the slow, effortful, analytical mode of thought that Kahneman identified. And System 2, as Kahneman demonstrated, is *lazy*. It conserves energy. It delegates to System 1 whenever possible[@kahneman2011, p. 39-49].
 
 Mind viruses exploit this efficiency. They offer simple stories. "It's all because of *them*." "There is only *one* thing that matters." "The past was golden, the present is corrupted, and *we* can restore what was lost." These stories are appealing not because they are true but because they are *easy*. They reduce cognitive load. They resolve ambiguity. They allow you to stop thinking.
 
@@ -69,11 +69,11 @@ Listen carefully to someone who is deeply embedded in a belief system. Notice th
 
 This is one of the strangest and most consistent features of ideological possession: the infected person speaks in phrases. They deploy slogans, catchphrases, and rhetorical formulations that they did not invent and have never questioned. "Structural oppression." "The free market solves everything." "Follow the science." "Make it great again." "Trust the plan."
 
-These phrases are memes in the purest Dawkinsian sense — "units of cultural transmission" that "propagate themselves by leaping from brain to brain"[^4]. When you use them, you are not expressing your own thought. You are *replicating* someone else's. The phrase has used you to make another copy of itself in another mind.
+These phrases are memes in the purest Dawkinsian sense — "units of cultural transmission" that "propagate themselves by leaping from brain to brain"[@dawkins1976, p. 172]. When you use them, you are not expressing your own thought. You are *replicating* someone else's. The phrase has used you to make another copy of itself in another mind.
 
 This is not the same as using technical vocabulary. Every field has its jargon, and jargon can be useful. The difference is that a person who genuinely understands a concept can explain it in different words, from different angles, to different audiences. A person who is merely infected can only *repeat* it. Ask them to restate the idea without the slogan, and they struggle. The slogan *is* the idea to them — there is nothing underneath it.
 
-Sigmund Freud, writing in 1927 about religious belief, identified something similar. He called it "illusion" — not the same as delusion or error, but a belief whose "dominant element" is "the fulfillment of a wish"[^5]. An illusion, in Freud's sense, is not necessarily false. It is simply *motivated by comfort rather than evidence*. You believe it because it would be unbearable not to. This is why intellectual arguments rarely defeat a mind virus. You are not fighting a false belief. You are fighting a belief that protects the believer from something they cannot face.
+Sigmund Freud, writing in 1927 about religious belief, identified something similar. He called it "illusion" — not the same as delusion or error, but a belief whose "dominant element" is "the fulfillment of a wish"[@freud1927]. An illusion, in Freud's sense, is not necessarily false. It is simply *motivated by comfort rather than evidence*. You believe it because it would be unbearable not to. This is why intellectual arguments rarely defeat a mind virus. You are not fighting a false belief. You are fighting a belief that protects the believer from something they cannot face.
 
 ---
 
@@ -87,7 +87,7 @@ This brings us to the deepest symptom — and the most difficult to face.
 
 The reason mind viruses are so hard to defeat is not that the arguments for them are strong. It is that the alternative — letting go of the belief — feels like annihilation.
 
-Jung understood this. He wrote that the psyche develops elaborate defenses — rites, dogmas, belief systems — precisely to keep the chaos of the unconscious at bay. "This was the purpose of rite and dogma," he wrote. "They were dams and walls to keep back the dangers of the unconscious."[^6] When those walls come down, what rushes in is not freedom. It is terror. The void. The realization that you do not know who you are, what you believe, or what life means without the structure that has been holding you together.
+Jung understood this. He wrote that the psyche develops elaborate defenses — rites, dogmas, belief systems — precisely to keep the chaos of the unconscious at bay. "This was the purpose of rite and dogma," he wrote. "They were dams and walls to keep back the dangers of the unconscious."[@jung1959, p. 40] When those walls come down, what rushes in is not freedom. It is terror. The void. The realization that you do not know who you are, what you believe, or what life means without the structure that has been holding you together.
 
 This is why people cling to ideologies that make them miserable. This is why a person will defend a belief that has cost them relationships, opportunities, peace of mind. The belief may be painful, but *losing it would be worse*. It would mean confronting the emptiness — the question of who you are when you are not a believer, a follower, a soldier in someone else's army.
 
@@ -142,10 +142,3 @@ But before we get there, let's sit with what we've learned: that your beliefs ma
 The question to carry into the next chapter is not "Am I infected?" — you almost certainly are, to some degree, by multiple things — but rather: *Which infections am I ready to examine?*
 
 ---
-
-[^1]: Daniel Kahneman, *Thinking, Fast and Slow* (Farrar, Straus and Giroux, 2011), [p.19-24]
-[^2]: C. G. Jung, *The Archetypes and the Collective Unconscious*, Collected Works Vol. 9, Part 1 (Princeton University Press, 1959/1968), [p.40]
-[^3]: Kahneman, *Thinking, Fast and Slow*, [p.39-49]
-[^4]: Richard Dawkins, *The Selfish Gene* (Oxford University Press, 1976), [p.172]
-[^5]: Sigmund Freud, *The Future of an Illusion* (1927), Chapter VI
-[^6]: Jung, *Archetypes and the Collective Unconscious*, [p.40]

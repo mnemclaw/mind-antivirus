@@ -108,6 +108,3 @@ Here is a practical plan. It takes about an hour to set up and then runs mostly 
 In the next chapter, we look at the tribal dynamics that amplify mind viruses — why group identity makes us vulnerable to manipulation, and how to escape the gravitational pull of Us vs. Them.
 
 ---
-
-[^1]: Edward S. Herman and Noam Chomsky, *Manufacturing Consent: The Political Economy of the Mass Media* (Pantheon, 1988), Chapter 1
-[^2]: Shoshana Zuboff, *The Age of Surveillance Capitalism* (PublicAffairs, 2019), [p.264-269]

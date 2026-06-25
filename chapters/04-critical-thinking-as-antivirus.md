@@ -23,7 +23,7 @@ This chapter covers the foundation: how to think clearly. Not in the abstract se
 
 ## The Two Systems in Your Head
 
-Every cognitive defense strategy begins with an understanding of Daniel Kahneman's most important discovery: you have two thinking systems, and they are terrible at sharing the steering wheel[^1].
+Every cognitive defense strategy begins with an understanding of Daniel Kahneman's most important discovery: you have two thinking systems, and they are terrible at sharing the steering wheel[@kahneman2011, p. 19-24].
 
 **System 1** is automatic. It's the part of you that recognizes a friend's face in a crowd, completes the phrase "bread and..." before you consciously decide to, and flinches when you hear a loud noise. System 1 is fast, effortless, and always on. It handles the vast majority of your daily decisions — most of which it handles well enough that you never notice it working.
 
@@ -33,7 +33,7 @@ Here is the problem: mind viruses attack System 1, and System 1 doesn't check wi
 
 When you see a headline that makes you angry, System 1 processes it instantly — emotional reaction, tribal categorization, threat assessment — before System 2 has even finished reading the words. By the time analytical thinking arrives, the emotional verdict has already been rendered. System 2's job, most of the time, is not to discover the truth but to *rationalize* what System 1 already decided to believe.
 
-Kahneman called this "What You See Is All There Is"[^2]. System 1 treats the information immediately available as if it were the complete picture. It doesn't ask what's missing. It doesn't wonder about alternative explanations. It builds the best story it can from the fragments it has — and then it believes that story, confidently, uncritically.
+Kahneman called this "What You See Is All There Is"[@kahneman2011, p. 79-85]. System 1 treats the information immediately available as if it were the complete picture. It doesn't ask what's missing. It doesn't wonder about alternative explanations. It builds the best story it can from the fragments it has — and then it believes that story, confidently, uncritically.
 
 The first and most important critical thinking skill is simply this: **pause**. When you feel a strong emotional reaction to new information — anger, vindication, fear, contempt — that reaction *is* System 1. It arrived too fast to be the product of careful thought. The pause creates a gap between stimulus and response, and in that gap, System 2 has a chance to wake up.
 
@@ -45,7 +45,7 @@ The first and most important critical thinking skill is simply this: **pause**. 
 
 ## The Sagan Standard: Extraordinary Claims Require Extraordinary Evidence
 
-Carl Sagan, the astronomer, popularized a rule that applies to every domain of belief: "Extraordinary claims require extraordinary evidence."[^3]
+Carl Sagan, the astronomer, popularized a rule that applies to every domain of belief: "Extraordinary claims require extraordinary evidence."[@sagan1995, ch. 12]
 
 This sounds obvious. It is not obvious in practice. The trouble is that what counts as "extraordinary" depends on your baseline beliefs — and your baseline beliefs are shaped, in part, by whatever mind viruses you already carry.
 
@@ -134,8 +134,3 @@ This takes maybe ten minutes. Ten minutes, for a claim that might otherwise colo
 In the next chapter, we'll move from the cognitive tools to the emotional ones. Because the mind virus doesn't just attack your thinking. It attacks your *feelings*. And a mind that cannot regulate its own emotions is a mind that will be regulated by whoever can trigger them.
 
 ---
-
-[^1]: Daniel Kahneman, *Thinking, Fast and Slow* (Farrar, Straus and Giroux, 2011), [p.19-24]
-[^2]: Kahneman, *Thinking, Fast and Slow*, [p.79-85]
-[^3]: Carl Sagan, *The Demon-Haunted World: Science as a Candle in the Dark* (Random House, 1995), Chapter 12
-[^4]: Adapted from research notes for this book (2026)

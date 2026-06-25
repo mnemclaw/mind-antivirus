@@ -1,8 +1,25 @@
 # Raw sources (too large for git)
 sources/raw/
 
+# Binary source files — keep only extracted text (.txt, .md)
+sources/extracted/**/*.pdf
+sources/extracted/**/*.epub
+sources/extracted/**/*.mobi
+sources/extracted/**/*.azw3
+sources/extracted/**/*.djvu
+
+# Also ignore binary PDFs in other source dirs
+sources/**/*.pdf
+sources/**/*.epub
+sources/**/*.mobi
+sources/**/*.azw3
+sources/**/*.djvu
+
 # Build artifacts
 build/
+*.html
+*.epub
+*.mobi
 
 # Python
 __pycache__/
@@ -15,3 +32,10 @@ __pycache__/
 # Editor
 .vscode/
 .idea/
+
+# Project proposals (not book content)
+projektantrag-demokratie-stiftung-basel.md
+projektantrag-demokratie-stiftung-basel.pdf
+
+# Junk / work-in-progress source dirs
+sources/lyotard_differend/

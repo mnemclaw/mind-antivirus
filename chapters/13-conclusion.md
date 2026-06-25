@@ -11,7 +11,7 @@ word_count_target: 2000
 
 In 1943, the psychiatrist Viktor Frankl was deported to Auschwitz. He lost his wife, his parents, his brother, and most of his friends. He lost his life's work—a manuscript he had been carrying in his coat, destroyed on arrival. He lost his name, replaced by a number tattooed on his arm. He lost, in a sense, everything that a human being can lose except one thing.
 
-"Everything can be taken from a man but one thing," Frankl wrote after his liberation, "the last of the human freedoms—to choose one's attitude in any given set of circumstances, to choose one's own way."[^1]
+"Everything can be taken from a man but one thing," Frankl wrote after his liberation, "the last of the human freedoms—to choose one's attitude in any given set of circumstances, to choose one's own way."[@frankl1946]
 
 Frankl's insight, forged in the most extreme conditions imaginable, is the thesis of this book restated in its starkest form. Mind viruses—whether dopamine-optimized platforms, surveillance apparatuses, economic precarity, or propaganda systems—operate by narrowing the space between stimulus and response. They present a stimulus (a notification, a threat, a manufactured outrage) and they make the response feel automatic, inevitable, not-chosen. The mind virus that works is the one you do not notice working.
 
@@ -26,6 +26,8 @@ This book has examined mind viruses across multiple domains:
 - **Emotional viruses** (Part 1): how anger, fear, and righteous indignation can be triggered by design, transforming reasonable people into vectors of contagion for affects they did not choose.
 
 - **Ideological viruses** (Part 1): how belief systems function as cognitive immune disorders—protecting against some ideas so aggressively that they destroy the capacity to evaluate any idea.
+
+- **Hyperstition** (Part 2, interlude): how stories don't just describe reality but assemble it—and why repetition is participation regardless of belief.
 
 - **Psychological defense** (Part 2): the tools for building immunity—silence, attention training, critical thinking, the cultivation of an observing self.
 
@@ -59,6 +61,8 @@ It can be a *practice*, not a belief. A set of habits that strengthen the capaci
 
 - **Attention practice**: the daily discipline of directing attention voluntarily, so that algorithms cannot so easily direct it for you.
 
+- **Amplification awareness**: the practice of asking, before sharing or reacting to any narrative: *What is this story doing? Do I want to help it do that?* Recognizing that attention is never neutral — it is always a form of participation.
+
 - **Silence practice**: the regular experience of inner quiet, so that the noise of the attention economy is recognizable as noise.
 
 - **Steel-manning**: the discipline of understanding opposing views in their strongest form, so that the in-group/out-group mechanism does not operate unconsciously.
@@ -86,5 +90,3 @@ This is not a political statement. It is a declaration of cognitive sovereignty�
 The fight begins with you. It always does.
 
 ---
-
-[^1]: Viktor E. Frankl, *Man's Search for Meaning* (1946), Part I.

@@ -47,7 +47,7 @@ The book is organized in four parts, following the arc of treatment:
 
 **Part 1 — Understanding the Infection.** What mind viruses are, how they spread, and how to recognize the symptoms in yourself and others. Chapters 1 through 3.
 
-**Part 2 — Building Mental Immunity.** The cognitive and emotional skills that make your mind a less hospitable environment for parasitic ideas. Chapters 4 through 6.
+**Part 2 — Building Mental Immunity.** The cognitive and emotional skills that make your mind a less hospitable environment for parasitic ideas. Chapters 4 through 6, including an interlude on hyperstition — how stories don't just describe reality but assemble it.
 
 **Part 3 — Navigating a Sick World.** How to consume information without being consumed by it, how to escape tribal dynamics that exhaust you, and how to reclaim your capacity for genuine choice. Chapters 7 through 9.
 
@@ -76,6 +76,3 @@ Not a preference — not a restaurant or a song. A significant belief about how 
 That habit begins now. Turn the page.
 
 ---
-
-[^1]: Richard Dawkins, *The Selfish Gene* (Oxford University Press, 1976), Chapter 11
-[^2]: C. G. Jung, *The Archetypes and the Collective Unconscious*, Collected Works Vol. 9, Part 1 (Princeton University Press, 1959/1968)

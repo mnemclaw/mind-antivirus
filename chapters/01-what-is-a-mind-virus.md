@@ -32,21 +32,21 @@ This is not a metaphor. It is a description of a real phenomenon, observed indep
 
 In 1976, an evolutionary biologist named Richard Dawkins published a book called *The Selfish Gene*. Most of it was about how genes — the biological replicators that build bodies — drive evolution through natural selection. But in the final chapter, Dawkins did something unexpected. He proposed that genes are not the only replicators on Earth.
 
-> "I think that a new kind of replicator has recently emerged on this very planet. It is staring us in the face. It is still in its infancy, still drifting clumsily about in its primeval soup, but already it is achieving evolutionary change at a rate that leaves the old gene panting far behind. The new soup is the soup of human culture."[^1]
+> "I think that a new kind of replicator has recently emerged on this very planet. It is staring us in the face. It is still in its infancy, still drifting clumsily about in its primeval soup, but already it is achieving evolutionary change at a rate that leaves the old gene panting far behind. The new soup is the soup of human culture."[@dawkins1976, p. 171]
 
 He needed a name for this new replicator. He considered "mimeme," from the Greek root for imitation, then shortened it — because it needed to sound like "gene," and because it rhymed with "cream."
 
 He called it the **meme**.
 
-Examples of memes, Dawkins wrote, are "tunes, ideas, catch-phrases, clothes fashions, ways of making pots or of building arches. Just as genes propagate themselves in the gene pool by leaping from body to body via sperms or eggs, so memes propagate themselves in the meme pool by leaping from brain to brain via a process which, in the broad sense, can be called imitation."[^2]
+Examples of memes, Dawkins wrote, are "tunes, ideas, catch-phrases, clothes fashions, ways of making pots or of building arches. Just as genes propagate themselves in the gene pool by leaping from body to body via sperms or eggs, so memes propagate themselves in the meme pool by leaping from brain to brain via a process which, in the broad sense, can be called imitation."[@dawkins1976, p. 172]
 
 And then he delivered the line that gave this book its central image:
 
-> "When you plant a fertile meme in my mind you literally parasitize my brain, turning it into a vehicle for the meme's propagation in just the way that a virus may parasitize the genetic mechanism of a host cell."[^3]
+> "When you plant a fertile meme in my mind you literally parasitize my brain, turning it into a vehicle for the meme's propagation in just the way that a virus may parasitize the genetic mechanism of a host cell."[@dawkins1976, p. 172]
 
 This wasn't poetic language. Dawkins, with the precision of a zoologist, was describing a mechanism. Ideas don't just *spread*. They *use* us. They compete for scarce resources — attention, memory, repetition — and the ones that are best at getting themselves repeated win. Not because they're true. Not because they're helpful. Because they're *infectious*.
 
-The idea of God, Dawkins noted, has survived for millennia not because anyone can prove it, but because it provides "a superficially plausible answer to deep and troubling questions about existence. It suggests that injustices in this world may be rectified in the next."[^4] It comforts. And a comforting idea gets repeated. The meme doesn't need to be true — it only needs to be *good at being believed*.
+The idea of God, Dawkins noted, has survived for millennia not because anyone can prove it, but because it provides "a superficially plausible answer to deep and troubling questions about existence. It suggests that injustices in this world may be rectified in the next."[@dawkins1976, p. 172-173] It comforts. And a comforting idea gets repeated. The meme doesn't need to be true — it only needs to be *good at being believed*.
 
 ---
 
@@ -58,13 +58,13 @@ The idea of God, Dawkins noted, has survived for millennia not because anyone ca
 
 Dawkins gave us the mechanism. But a different thinker, working decades earlier from a completely different tradition, had already described what it *feels like* from the inside.
 
-Carl Jung was a Swiss psychiatrist who spent his career mapping the depths of the human mind. Among his most important discoveries was the concept of the **collective unconscious** — a layer of the psyche, deeper than personal memory, that contains what he called **archetypes**: "primordial types, that is, universal images that have existed since the remotest times."[^5]
+Carl Jung was a Swiss psychiatrist who spent his career mapping the depths of the human mind. Among his most important discoveries was the concept of the **collective unconscious** — a layer of the psyche, deeper than personal memory, that contains what he called **archetypes**: "primordial types, that is, universal images that have existed since the remotest times."[@jung1959, p. 18]
 
 Archetypes are not ideas you invent. They are patterns that *inhabit* you. The hero. The mother. The trickster. The wise old man. Every culture tells versions of the same stories because the underlying templates are not cultural — they are human.
 
 But Jung noticed something unsettling about these archetypes. When one of them takes hold of a person, it doesn't just *influence* them. It *possesses* them.
 
-> "All man's strivings have therefore been directed towards the consolidation of consciousness. This was the purpose of rite and dogma; they were dams and walls to keep back the dangers of the unconscious... The wall is broken down and gives way to possession."[^6]
+> "All man's strivings have therefore been directed towards the consolidation of consciousness. This was the purpose of rite and dogma; they were dams and walls to keep back the dangers of the unconscious... The wall is broken down and gives way to possession."[@jung1959, p. 40]
 
 This is what Jung meant by "ideological possession." A person overtaken by an archetype loses the capacity to think independently. They stop being a *person* and become a *mouthpiece*. Their opinions are not really theirs — they are the opinions of whatever pattern has seized the driver's seat. Ask them *why* they believe what they believe, and they will give you answers, but the answers will feel strangely circular, borrowed, automatic. Because they are.
 
@@ -139,10 +139,3 @@ The question is not *whether* you've been infected. It is *which* infections you
 The rest of this book is those tools.
 
 ---
-
-[^1]: Richard Dawkins, *The Selfish Gene* (Oxford University Press, 1976), [p.171]
-[^2]: Dawkins, *The Selfish Gene*, [p.172]
-[^3]: Dawkins, *The Selfish Gene*, [p.172], quoting N. K. Humphrey
-[^4]: Dawkins, *The Selfish Gene*, [p.172-173]
-[^5]: C. G. Jung, *The Archetypes and the Collective Unconscious*, Collected Works Vol. 9, Part 1 (Princeton University Press, 1959/1968), [p.18]
-[^6]: Jung, *Archetypes and the Collective Unconscious*, [p.40]

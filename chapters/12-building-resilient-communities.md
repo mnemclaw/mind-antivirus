@@ -109,5 +109,3 @@ This is the long game. It will not be won in a year or a decade. But it is winna
 The conclusion of this book is brief. You have the tools. You have the understanding. The rest is practice.
 
 ---
-
-[^1]: Adapted from the research notes for this book (2026)

@@ -29,13 +29,13 @@ This is not a conspiracy theory. It is a business model. And understanding how i
 
 ## The Infection Cycle
 
-Every mind virus follows a three-stage infection cycle that has been documented across every domain of human communication: emotional engagement, repetition, and social reinforcement[^1].
+Every mind virus follows a three-stage infection cycle that has been documented across every domain of human communication: emotional engagement, repetition, and social reinforcement[@kahneman2011, p. 19-24].
 
 **Stage one: emotional engagement.** You cannot be infected by an idea you don't notice. The first thing any meme needs is your attention. And the most reliable way to get attention from a human brain is to trigger an emotion — ideally a strong one. Fear works. Anger works better. Outrage — the sense that something is *wrong* and *someone* is to blame — works best of all.
 
-This is not a coincidence of modern media. It is a feature of human cognition. Psychologist Daniel Kahneman, who won a Nobel Prize for his research on how we think, described two systems operating in every human mind[^2]. System 1 is fast, emotional, and intuitive. It reacts instantly to threats, rewards, and social cues. System 2 is slow, analytical, and effortful. It's the part of you that can solve a math problem or question a gut feeling.
+This is not a coincidence of modern media. It is a feature of human cognition. Psychologist Daniel Kahneman, who won a Nobel Prize for his research on how we think, described two systems operating in every human mind[@kahneman2011, p. 19]. System 1 is fast, emotional, and intuitive. It reacts instantly to threats, rewards, and social cues. System 2 is slow, analytical, and effortful. It's the part of you that can solve a math problem or question a gut feeling.
 
-When you encounter a mind virus — an enraging headline, a tear-jerking video, a meme that makes you feel morally superior — it bypasses System 2 entirely and triggers System 1 directly. You *feel* before you *think*. By the time System 2 catches up, the emotion has already shaped your interpretation of what you saw. Kahneman called this "What You See Is All There Is" — the tendency of the mind to treat whatever information is immediately available as if it were the complete picture[^3].
+When you encounter a mind virus — an enraging headline, a tear-jerking video, a meme that makes you feel morally superior — it bypasses System 2 entirely and triggers System 1 directly. You *feel* before you *think*. By the time System 2 catches up, the emotion has already shaped your interpretation of what you saw. Kahneman called this "What You See Is All There Is" — the tendency of the mind to treat whatever information is immediately available as if it were the complete picture[@kahneman2011, p. 79-85].
 
 **Stage two: repetition.** An idea that reaches you once is a visitor. An idea that reaches you ten times begins to feel like a fact. This is the "mere-exposure effect" — the psychological phenomenon by which familiarity breeds acceptance. You can know, intellectually, that a claim is unproven or even false. But if you hear it enough times, from enough sources, your resistance erodes. The meme doesn't need to convince you in a single argument. It just needs to outlast you.
 
@@ -43,7 +43,7 @@ This is why the sheer *volume* of information matters. A person who reads one ne
 
 **Stage three: social reinforcement.** The most powerful amplifier of any belief is the knowledge that people around you share it. Human beings are social animals. We evolved in small groups where exclusion meant death. The part of your brain that monitors social approval doesn't know — and doesn't care — that your tribe is now digital. When you see your friends, your family, your coworkers, and the strangers in your feed all reacting to the same idea with the same emotion, your instinct is not to question the idea. Your instinct is to belong.
 
-Social psychologist Jonathan Haidt has documented how moral emotions — especially outrage and disgust — function as "tribal binding mechanisms"[^4]. They don't just tell you what to think. They tell you *who you are* — which group you're in, which group you're against, and why the distinction matters. This is deeply satisfying at a neurological level. It resolves ambiguity. It provides meaning. It makes you feel like you're part of something bigger than yourself. The mind virus doesn't just colonize your thoughts — it colonizes your identity.
+Social psychologist Jonathan Haidt has documented how moral emotions — especially outrage and disgust — function as "tribal binding mechanisms"[@haidt2012, p. 3]. They don't just tell you what to think. They tell you *who you are* — which group you're in, which group you're against, and why the distinction matters. This is deeply satisfying at a neurological level. It resolves ambiguity. It provides meaning. It makes you feel like you're part of something bigger than yourself. The mind virus doesn't just colonize your thoughts — it colonizes your identity.
 
 ---
 
@@ -55,7 +55,7 @@ Social psychologist Jonathan Haidt has documented how moral emotions — especia
 
 If the infection cycle explains *how* ideas get into individual minds, the propaganda model explains *which* ideas get amplified in the first place.
 
-In 1988, Edward Herman and Noam Chomsky published a book called *Manufacturing Consent* that described what they called "a propaganda model" of mass media[^5]. The model identified five structural filters that determine which stories get told, which get buried, and which framing is applied to everything in between. The model was developed before the internet, but it describes the architecture of today's information environment with eerie precision.
+In 1988, Edward Herman and Noam Chomsky published a book called *Manufacturing Consent* that described what they called "a propaganda model" of mass media[@herman1988, ch. 1]. The model identified five structural filters that determine which stories get told, which get buried, and which framing is applied to everything in between. The model was developed before the internet, but it describes the architecture of today's information environment with eerie precision.
 
 Here are the five filters — not as a political argument, but as a description of how any media system works when money is involved[^6]:
 
@@ -87,9 +87,9 @@ Think about what happens when you scroll through a feed designed by an algorithm
 
 This creates a feedback loop unprecedented in human history. Your emotional reactions are measured, modeled, and monetized. Every time you pause — just slightly — on a headline that makes you angry, the algorithm registers that anger as attention. It serves you more anger. You become angrier. You engage more. The cycle tightens.
 
-Shoshana Zuboff, in her book about the economics of digital platforms, called this "instrumentarian power" — a form of influence that "knows and shapes human behavior toward others' ends"[^7]. The goal is not to sell you a product. The goal is to *produce* you — to turn your attention, your emotions, and eventually your future behavior into something that can be predicted and traded.
+Shoshana Zuboff, in her book about the economics of digital platforms, called this "instrumentarian power" — a form of influence that "knows and shapes human behavior toward others' ends"[@zuboff2019, p. 266]. The goal is not to sell you a product. The goal is to *produce* you — to turn your attention, your emotions, and eventually your future behavior into something that can be predicted and traded.
 
-Evgeny Morozov, writing about what he called "slacktivism," documented how this system produces a particularly devastating side effect: it creates the *feeling* of political participation while draining the capacity for actual political action[^8]. Sharing a post feels like doing something. It relieves the internal pressure to act. And then you scroll on, your emotional energy spent on a gesture that changed nothing. The platform wins — your attention has been monetized — and the cause you cared about receives nothing but metrics.
+Evgeny Morozov, writing about what he called "slacktivism," documented how this system produces a particularly devastating side effect: it creates the *feeling* of political participation while draining the capacity for actual political action[@morozov2011]. Sharing a post feels like doing something. It relieves the internal pressure to act. And then you scroll on, your emotional energy spent on a gesture that changed nothing. The platform wins — your attention has been monetized — and the cause you cared about receives nothing but metrics.
 
 ---
 
@@ -103,7 +103,7 @@ If the filters and the algorithms are the infrastructure, the strategy that expl
 
 In 2018, political strategist Steve Bannon described his approach to information warfare in an interview: the goal is not to win individual arguments. The goal is to overwhelm the system's capacity to process information, so that no single story can gain traction before the next one arrives. It is a strategy of chaos — and chaos, for those who understand how the infrastructure works, is an advantage.
 
-This is not a uniquely modern invention. In 2002, French author Sylvain Timsit published an essay describing ten strategies of mass manipulation that have circulated widely — though they are frequently misattributed to Chomsky online[^9]. The list reads like a manual for the modern information environment: distract the public, create problems and then offer solutions, use emotional manipulation over rational argument, keep people in a state of ignorance and mediocrity, encourage them to embrace mediocrity as a virtue.
+This is not a uniquely modern invention. In 2002, French author Sylvain Timsit published an essay describing ten strategies of mass manipulation that have circulated widely — though they are frequently misattributed to Chomsky online[@timsit2002]. The list reads like a manual for the modern information environment: distract the public, create problems and then offer solutions, use emotional manipulation over rational argument, keep people in a state of ignorance and mediocrity, encourage them to embrace mediocrity as a virtue.
 
 Timsit's strategies and Bannon's "flood the zone" share the same logic: a population that is overwhelmed, confused, and emotionally exhausted cannot organize. It cannot think. It can only react. And reaction, unlike deliberation, is easy to predict and easy to manipulate.
 
@@ -122,13 +122,3 @@ The truth is both more mundane and more useful. Mind viruses spread because the 
 This is good news. It means you don't need to defeat a conspiracy. You need to understand a system. And systems can be navigated once you understand how they work.
 
 ---
-
-[^1]: Daniel Kahneman, *Thinking, Fast and Slow* (Farrar, Straus and Giroux, 2011), [p.19-24]
-[^2]: Kahneman, *Thinking, Fast and Slow*, [p.19]
-[^3]: Kahneman, *Thinking, Fast and Slow*, [p.79-85]
-[^4]: Jonathan Haidt, *The Righteous Mind: Why Good People Are Divided by Politics and Religion* (Vintage, 2012), [p.3]
-[^5]: Edward S. Herman and Noam Chomsky, *Manufacturing Consent: The Political Economy of the Mass Media* (Pantheon, 1988), Chapter 1
-[^6]: Herman and Chomsky, *Manufacturing Consent*, Chapter 1, "A Propaganda Model"
-[^7]: Shoshana Zuboff, *The Age of Surveillance Capitalism* (PublicAffairs, 2019), [p.266]
-[^8]: Evgeny Morozov, *The Net Delusion: The Dark Side of Internet Freedom* (PublicAffairs, 2011)
-[^9]: Sylvain Timsit, "Les 10 stratégies de manipulation de masses" (2002). The English version circulating online is frequently misattributed to Noam Chomsky. The original French text is by Timsit.

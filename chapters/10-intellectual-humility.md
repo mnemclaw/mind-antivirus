@@ -35,7 +35,7 @@ Neither extreme works. Arrogant certainty makes you a vector for mind viruses. P
 
 Intellectual humility is the skill of occupying the *middle* of the curve: high confidence *and* high openness, simultaneously. You can believe something strongly enough to act on it. And you can remain genuinely interested in evidence that you might be wrong. These are not contradictory. They are complementary. The strongest convictions are the ones that have survived repeated exposure to the best counter-arguments — not the ones that have been protected from ever encountering them.
 
-Daniel Kahneman, whose work on cognitive bias we've drawn on throughout this book, exemplified this quality. Despite winning a Nobel Prize for discoveries that transformed how we understand the mind, he remained, by all accounts, genuinely curious about criticism of his work. He did not defend his theories as territory to be protected. He treated them as hypotheses to be tested — and when evidence suggested they needed revision, he revised them[^1].
+Daniel Kahneman, whose work on cognitive bias we've drawn on throughout this book, exemplified this quality. Despite winning a Nobel Prize for discoveries that transformed how we understand the mind, he remained, by all accounts, genuinely curious about criticism of his work. He did not defend his theories as territory to be protected. He treated them as hypotheses to be tested — and when evidence suggested they needed revision, he revised them[@kahneman2011, p. 3-18].
 
 This is not a talent. It is a practice. And like the practices in the earlier chapters, it can be developed through deliberate repetition.
 
@@ -98,5 +98,3 @@ This habit does two things simultaneously. It makes your claims more credible to
 Intellectual humility is the gateway to the final two chapters of Part 4. Without it, you cannot have genuine dialogue — only combat. Without it, you cannot build community — only tribe. In the next chapter, we'll look at how to talk to people you disagree with, including people you love who are still in the grip of ideas you've learned to see through.
 
 ---
-
-[^1]: Daniel Kahneman, *Thinking, Fast and Slow* (Farrar, Straus and Giroux, 2011), [p.3-18]

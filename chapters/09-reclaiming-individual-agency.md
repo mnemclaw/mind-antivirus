@@ -48,7 +48,7 @@ This is what the research notes meant by "I choose not to." The phrase is more p
 
 ## The Escape from Freedom
 
-There is a paradox at the heart of agency that must be confronted directly. Agency is terrifying. Erich Fromm, a psychoanalyst writing in 1941 about the rise of fascism, identified a pattern that explains why people voluntarily surrender their freedom[^1].
+There is a paradox at the heart of agency that must be confronted directly. Agency is terrifying. Erich Fromm, a psychoanalyst writing in 1941 about the rise of fascism, identified a pattern that explains why people voluntarily surrender their freedom[@fromm1941].
 
 Freedom, Fromm argued, is psychologically expensive. When you are free, you are responsible for your choices. You cannot blame your circumstances on your leader, your ideology, or your tribe. You cannot take comfort in the certainty that you are doing what you're supposed to do, because there is no "supposed to" — there is only what you decide. This is a burden. It produces anxiety. And many people, when given the choice between anxious freedom and comfortable submission, choose submission.
 
@@ -114,7 +114,7 @@ You find that the void was never empty. It was just quiet. And in the quiet, som
 
 These preferences are modest. They do not demand that you proselytize or defend them. They simply are. And discovering them — not constructing them, but *discovering* what was already there, underneath the noise — is one of the quietest and most profound experiences a human being can have.
 
-Nietzsche, who was not given to sentimentality, described something like this as the goal of psychological development: to "become what one is."[^2] Not to create yourself from nothing. Not to adopt an identity from a menu of available options. But to strip away everything that is not you until what remains is, unmistakably, yourself.
+Nietzsche, who was not given to sentimentality, described something like this as the goal of psychological development: to "become what one is."[@nietzsche1908] Not to create yourself from nothing. Not to adopt an identity from a menu of available options. But to strip away everything that is not you until what remains is, unmistakably, yourself.
 
 This is the destination the entire book has been pointing toward. Not a particular set of beliefs. Not a political program. Not an ideology to replace the ones you've shed. Just *you* — clearer, quieter, more capable of choosing what you actually want, less susceptible to being told what to want by people who profit from your compliance.
 
@@ -131,6 +131,3 @@ But you will have something you didn't have before: a self to come back to. A ba
 In the next chapter, we turn from reclaiming agency to the virtue that makes sustained agency possible: intellectual humility. How to be confident enough to act and humble enough to learn. How to hold convictions without being held by them.
 
 ---
-
-[^1]: Erich Fromm, *Escape from Freedom* (Farrar and Rinehart, 1941), Chapter II, "The Emergence of the Individual and the Ambiguity of Freedom"
-[^2]: Friedrich Nietzsche, *Ecce Homo* (1908), subtitle: "How One Becomes What One Is"

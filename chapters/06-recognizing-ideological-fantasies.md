@@ -20,9 +20,9 @@ The philosopher Slavoj Žižek has bad news for you. And it is the most importan
 
 Here is the bad news: **cynicism is not freedom.** Knowing that a belief system manipulates you does not protect you from being manipulated by it. You can be fully aware that a mind virus is operating — that the news is filtered, the outrage is manufactured, the ideology is self-serving — and *still be infected by it*. In fact, this is the normal condition of modern life.
 
-Žižek, writing in 1989, identified a fundamental shift in how ideology works. The old model, inherited from Marx, was that ideology operates through ignorance: people don't know what they're doing, so they keep doing it. "They do not know it, but they are doing it."[^1]
+Žižek, writing in 1989, identified a fundamental shift in how ideology works. The old model, inherited from Marx, was that ideology operates through ignorance: people don't know what they're doing, so they keep doing it. "They do not know it, but they are doing it."[@iek1989]
 
-This no longer applies. The contemporary form of ideology, Žižek argues, operates through *cynical reason*: "They know very well what they are doing, but still, they are doing it."[^2]
+This no longer applies. The contemporary form of ideology, Žižek argues, operates through *cynical reason*: "They know very well what they are doing, but still, they are doing it."[@iek1989, §Cynicism as a Form of Ideology]
 
 This is the chapter that explains why simply being smart, well-read, and skeptical is not enough. And what actually is.
 
@@ -38,7 +38,7 @@ This is not false. But it is incomplete — and in its incompleteness, it is its
 
 He uses money as his example. Everyone knows that money is just paper — or, today, just numbers in a database. There is nothing magical about it. It represents social agreements, nothing more. And yet, in our actual daily activity, we treat money as if it possesses intrinsic value. We hand over goods and services for pieces of paper and feel that the exchange is real. We work jobs we dislike to accumulate digital balances and feel that something meaningful has been gained.
 
-The illusion, Žižek writes, is "not on the side of knowledge, it is already on the side of reality itself, of what the people are doing. What they do not know is that their social reality itself, their activity, is guided by an illusion."[^3]
+The illusion, Žižek writes, is "not on the side of knowledge, it is already on the side of reality itself, of what the people are doing. What they do not know is that their social reality itself, their activity, is guided by an illusion."[@iek1989, §Cynicism as a Form of Ideology]
 
 This is a devastating insight. It means you can read every book in this series, master every cognitive tool in Chapter 4, practice emotional detachment until you can sit in silence for hours — and still, when you walk into a store, you will treat money as if it matters. When you scroll past an outraging headline, you will feel the outrage. When you enter a bureaucratic office, you will lower your voice and follow the rules. Your knowledge that "this is just a social construction" has zero effect on your behavior.
 
@@ -56,7 +56,7 @@ Here is Zizek's most uncomfortable observation: the person who says "I know it's
 
 The old model of ideological control required people to believe. The new model works perfectly well with people who don't believe at all — as long as they keep participating. In fact, it may work *better* when people are cynical, because cynicism provides a release valve. You can laugh at the absurdity of your job. You can mock the politicians you vote for. You can post memes about how the media manipulates everyone while continuing to consume it. The cynical distance you maintain — the ironic detachment, the knowing smirk — is not resistance. It is the mechanism by which the system accommodates your awareness without changing anything you do.
 
-Žižek calls this "the cynical position": "They know very well what they are doing, but still, they are doing it."[^4]
+Žižek calls this "the cynical position": "They know very well what they are doing, but still, they are doing it."[@iek1989]
 
 This is the trap that catches the smartest people. The true believers — the people who genuinely think their ideology is correct — are at least *authentic* in their infection. The cynic thinks they are above the infection because they can see it. But seeing it and being free of it are completely different things. The cynic has simply developed a more sophisticated relationship to their captivity.
 
@@ -78,7 +78,7 @@ One of the research notes for this book contained a phrase that captures somethi
 
 The image is this: a person walking through life convinced they are awake, making decisions, exercising free will. But they are dreaming. The decisions they think they're making are determined by the logic of the dream — the assumptions, the roles, the scripts they absorbed before they were old enough to question them. They move through a world they believe is neutral reality, unaware that every perception they have is mediated by a framework that was installed without their consent.
 
-Baudrillard, the French philosopher who analyzed how media creates reality, described a world in which the distinction between reality and representation has collapsed — where we live in a "hyperreal" state in which copies of copies circulate without any connection to an original[^5]. The news reports on itself. The outrage responds to yesterday's outrage. The entire ecosystem of public discourse floats above material reality like a weather system, self-generating and self-referencing.
+Baudrillard, the French philosopher who analyzed how media creates reality, described a world in which the distinction between reality and representation has collapsed — where we live in a "hyperreal" state in which copies of copies circulate without any connection to an original[@baudrillard1981, ch. 1]. The news reports on itself. The outrage responds to yesterday's outrage. The entire ecosystem of public discourse floats above material reality like a weather system, self-generating and self-referencing.
 
 In this environment, "waking up" is not a single event. It is a continuous practice. Every morning, you must notice that the dream has reconstituted itself overnight. The headlines have organized themselves into a narrative. Your social circle is reacting to something you missed. The dream has a logic, and that logic exerts a gravitational pull on your perception. Simply recognizing it as a dream — once, on a particularly clear morning — is not enough. Tomorrow it will be back, and you will be pulled back into it, unless you practice noticing it *again*.
 
@@ -113,9 +113,3 @@ Here is the practical synthesis. None of these are original; they are assembled 
 In Part 3, we move from the internal work to the external environment. Now that you have the tools to recognize mind viruses and the practices to weaken their grip, how do you navigate a world designed to infect you? How do you consume information without being consumed by it? How do you relate to people you love who are still in the grip of ideas you've learned to see through? These are the questions the next chapters address.
 
 ---
-
-[^1]: Slavoj Žižek, *The Sublime Object of Ideology* (Verso, 1989), Introduction, citing Marx's *Capital*
-[^2]: Žižek, *The Sublime Object of Ideology*, §"Cynicism as a Form of Ideology"
-[^3]: Žižek, *The Sublime Object of Ideology*, §"Cynicism as a Form of Ideology"
-[^4]: Žižek, *The Sublime Object of Ideology*, citing Peter Sloterdijk, *Critique of Cynical Reason* (1983)
-[^5]: Jean Baudrillard, *Simulacra and Simulation* (University of Michigan Press, 1994 [1981]), Chapter 1, "The Precession of Simulacra"

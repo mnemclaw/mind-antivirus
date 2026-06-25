@@ -27,7 +27,7 @@ It almost never does. And the reason is not that the other person is stupid. It 
 
 Recall from Chapter 1: when a belief is fused with identity, an attack on the belief registers as an attack on the self. The person's threat-detection systems activate before their reasoning systems. They experience your argument not as information but as *aggression*. Their response is not to evaluate the evidence but to *defend*. The more evidence you present, the harder they defend, because each piece of counter-evidence is another threat to repel.
 
-This is called the **backfire effect** — the phenomenon by which presenting contrary evidence sometimes *strengthens* the false belief rather than weakening it[^1]. The person does not process your argument as a reason to reconsider. They process it as a reason to double down — because doubling down protects the identity that the argument threatens.
+This is called the **backfire effect** — the phenomenon by which presenting contrary evidence sometimes *strengthens* the false belief rather than weakening it[@haidt2012]. The person does not process your argument as a reason to reconsider. They process it as a reason to double down — because doubling down protects the identity that the argument threatens.
 
 If you have ever tried to argue someone out of a conspiracy theory, a religious conviction, or a deeply held political ideology, you have experienced this. The conversation goes nowhere. Both of you walk away more entrenched than before. The relationship is damaged. No one's mind was changed.
 
@@ -122,5 +122,3 @@ And sometimes, even this is not enough. Some people are not ready. Some infectio
 The final chapter of Part 4 extends these principles from individual relationships to the broader question of building community. How do you create spaces — among friends, among neighbors, among citizens — where mind viruses struggle to spread and clear thinking can flourish?
 
 ---
-
-[^1]: Jonathan Haidt, *The Righteous Mind* (Vintage, 2012), on the psychological mechanisms of moral conviction and resistance to counter-evidence

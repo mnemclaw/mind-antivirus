@@ -66,10 +66,18 @@ KNOWN_TITLES = {
     "wu-attention-merchants": ("The Attention Merchants: The Epic Scramble to Get Inside Our Heads", "Tim Wu", 2016),
     "zhuangzi---basic-writings-(watson)": ("Zhuangzi: Basic Writings", "Zhuangzi (trans. Burton Watson)", -300),
     "zizek-sublime-object": ("The Sublime Object of Ideology", "Slavoj Žižek", 1989),
+    "frank-luxury-fever": ("Luxury Fever: Why Money Fails to Satisfy in an Era of Excess", "Robert H. Frank", 1999),
+    "fromm-escape-from-freedom": ("Escape from Freedom", "Erich Fromm", 1941),
+    "fromm-to-have-or-to-be": ("To Have or to Be?", "Erich Fromm", 1976),
+    "han-psychopolitics": ("Psychopolitics: Neoliberalism and New Technologies of Power", "Byung-Chul Han", 2017),
+    "huxley-brave-new-world-revised": ("Brave New World", "Aldous Huxley", 1932),
+    "lippmann-public-opinion": ("Public Opinion", "Walter Lippmann", 1922),
+    "orwell-1984": ("Nineteen Eighty-Four", "George Orwell", 1949),
+    "rawls-theory-of-justice": ("A Theory of Justice", "John Rawls", 1971),
+    "greenwald-no-place-to-hide": ("No Place to Hide: Edward Snowden, the NSA, and the U.S. Surveillance State", "Glenn Greenwald", 2014),
+    "turkle-alone-together": ("Alone Together: Why We Expect More from Technology and Less from Each Other", "Sherry Turkle", 2011),
     "zuboff---age-of-surveillance-capitalism": ("The Age of Surveillance Capitalism", "Shoshana Zuboff", 2019),
 }
-
-# ── Helpers ──
 
 def make_citekey(author, year):
     """Generate a citekey like 'zuboff2019' from author name."""
@@ -126,7 +134,7 @@ def generate():
         real_file = find_real_file(dirpath)
         if not real_file:
             continue
-        word_count = len(real_file.read_text().split())
+        word_count = len(real_file.read_text(encoding='utf-8', errors='replace').split())
         if word_count < 500:
             continue
 

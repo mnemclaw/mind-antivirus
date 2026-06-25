@@ -15,7 +15,7 @@ word_count_target: 2200
 
 Hartmut Rosa begins his monumental study *Resonance* with a disarmingly simple observation: modernity is defined by acceleration. Not just technological acceleration — faster computers, faster transport — but a triple acceleration that transforms the basic conditions of human experience.
 
-First, **technological acceleration**: the things we use get faster. Second, **the acceleration of social change**: careers, relationships, identities, even what counts as normal behavior shift in years where they once took generations. Third, **the acceleration of the pace of life**: we do more tasks per unit of time, compressing more activity into fewer hours.[^1] Each form of acceleration feeds the others. The email that arrives instantly (technological) creates the expectation of an instant response (pace of life), which reshapes professional norms (social change), which requires new technologies for managing the overload.
+First, **technological acceleration**: the things we use get faster. Second, **the acceleration of social change**: careers, relationships, identities, even what counts as normal behavior shift in years where they once took generations. Third, **the acceleration of the pace of life**: we do more tasks per unit of time, compressing more activity into fewer hours.[@rosa2019, pt. 1] Each form of acceleration feeds the others. The email that arrives instantly (technological) creates the expectation of an instant response (pace of life), which reshapes professional norms (social change), which requires new technologies for managing the overload.
 
 The result, Rosa argues, is a peculiar form of suffering that defines the modern condition: **alienation**. Not the Marxist alienation of the worker from the product of their labor, but something more intimate: alienation from the world itself. The world changes faster than we can form meaningful relationships with it. Places become unfamiliar before we can love them. People become strangers before we can know them. Identities become obsolete before we can inhabit them.
 
@@ -34,7 +34,7 @@ Each of these mechanisms produces what Rosa calls "mute" relationships to the wo
 
 ## The Axis of Resonance
 
-Rosa's central concept is **resonance**: a mode of relationship in which subject and world meet in mutual transformation. It is not harmony. It is not control. It is not even necessarily pleasant. "Resonance," he writes, "is a form of relation to the world in which subject and world are mutually touched and — at the same time — transformed."[^2]
+Rosa's central concept is **resonance**: a mode of relationship in which subject and world meet in mutual transformation. It is not harmony. It is not control. It is not even necessarily pleasant. "Resonance," he writes, "is a form of relation to the world in which subject and world are mutually touched and — at the same time — transformed."[@rosa2019, ch. 2]
 
 A resonant experience has a specific shape. Something reaches you — a piece of music, a landscape, a conversation, a passage in a book — and you are *moved*. But you are not merely passive. You respond — you lean in, you listen harder, you feel something shift. And in that response, the world answers back. The music seems to know what you are feeling. The forest feels alive rather than mute. The conversation becomes a dialogue in which neither participant could have predicted what the other would say, yet each response feels *right*.
 
@@ -75,6 +75,3 @@ A notification that interrupts dinner makes the world more mute — it fractures
 The acceleration society will not slow down because you ask it to. But you can decide what you give your attention to — and you can decide, day by day, practice by practice, to invest that attention in what answers back.
 
 ---
-
-[^1]: Hartmut Rosa, *Resonance: A Sociology of Our Relationship to the World* (Polity, 2019), extracted source, Introduction and Part 1.
-[^2]: Rosa, *Resonance*, extracted source, Chapter 2.

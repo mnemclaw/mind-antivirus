@@ -25,7 +25,7 @@ This chapter addresses two intertwined problems. The first is tribalism itself �
 
 ## Why Outrage Is the Business Model
 
-Jonathan Haidt, a social psychologist who studies how moral emotions shape political behavior, made a discovery that explains a great deal about the modern information environment. He found that human moral reasoning operates on distinct "foundations" — innate psychological systems that produce quick, automatic judgments of right and wrong[^1].
+Jonathan Haidt, a social psychologist who studies how moral emotions shape political behavior, made a discovery that explains a great deal about the modern information environment. He found that human moral reasoning operates on distinct "foundations" — innate psychological systems that produce quick, automatic judgments of right and wrong[@haidt2012, p. 3].
 
 These foundations include care versus harm, fairness versus cheating, loyalty versus betrayal, authority versus subversion, sanctity versus degradation, and liberty versus oppression. Different people weight these foundations differently, which is one reason political disagreements can feel so intractable — you are not just disagreeing about facts but about which *kind* of concern matters most.
 
@@ -43,7 +43,7 @@ The result is that millions of people spend hours every day in a state of low-gr
 
 ## The Energy Drain
 
-The term "slacktivism" was popularized to describe a phenomenon that every social media user recognizes: the feeling of political participation that comes from sharing a post, liking a cause, or changing your profile picture to support a movement[^2]. The word implies laziness — that people who do these things are taking the easy way out. But the psychological reality is more insidious.
+The term "slacktivism" was popularized to describe a phenomenon that every social media user recognizes: the feeling of political participation that comes from sharing a post, liking a cause, or changing your profile picture to support a movement[@morozov2011]. The word implies laziness — that people who do these things are taking the easy way out. But the psychological reality is more insidious.
 
 Sharing a post does not merely *fail* to accomplish anything. It *relieves the pressure* to accomplish something. The act of performing concern online satisfies the internal demand to do something, and then you move on. The cause receives your attention and your metadata. It does not receive your time, your money, or your physical presence. Meanwhile, the platform that hosted your performance receives exactly what it wanted: your engagement, measured and monetized.
 
@@ -59,7 +59,7 @@ There is a deeper mechanism at work here, documented by behavioral economists an
 
 ## Ego Depletion: Why You Can't Think Straight After Scrolling
 
-There is a cognitive dimension to the energy drain that deserves its own explanation. Daniel Kahneman's research on cognitive effort revealed that self-control and deliberate thinking draw from a shared, limited pool of mental energy[^3]. When you exert self-control — resisting a temptation, managing an emotional reaction, forcing yourself to focus — you temporarily deplete that pool. While depleted, you are more impulsive, more susceptible to emotional manipulation, and less capable of the slow, analytical thinking that Chapter 4 described as essential to cognitive immunity.
+There is a cognitive dimension to the energy drain that deserves its own explanation. Daniel Kahneman's research on cognitive effort revealed that self-control and deliberate thinking draw from a shared, limited pool of mental energy[@kahneman2011, p. 39-49]. When you exert self-control — resisting a temptation, managing an emotional reaction, forcing yourself to focus — you temporarily deplete that pool. While depleted, you are more impulsive, more susceptible to emotional manipulation, and less capable of the slow, analytical thinking that Chapter 4 described as essential to cognitive immunity.
 
 Now consider what scrolling through social media actually requires of you. Every few seconds, you encounter a new stimulus designed to trigger an emotional reaction. You must decide — mostly unconsciously — whether to engage, whether to react, whether to respond. You see something that makes you angry, and you exert self-control to avoid firing off a reply. You see something that tempts you to compare your life unfavorably to someone else's curated highlight reel, and you manage the twinge of inadequacy. Over and over, hundreds of times per session, you are depleting your mental resources without noticing it.
 
@@ -120,8 +120,3 @@ This is not the efficient path to changing minds. It is the *only* path that wor
 In the next chapter, we move from escaping external group dynamics to reclaiming your internal agency — how to rediscover what you actually want, as opposed to what your tribe, your feed, and your infections have told you to want.
 
 ---
-
-[^1]: Jonathan Haidt, *The Righteous Mind: Why Good People Are Divided by Politics and Religion* (Vintage, 2012), [p.3]
-[^2]: Evgeny Morozov, *The Net Delusion: The Dark Side of Internet Freedom* (PublicAffairs, 2011)
-[^3]: Daniel Kahneman, *Thinking, Fast and Slow* (Farrar, Straus and Giroux, 2011), [p.39-49]
-[^4]: Cal Newport, *Digital Minimalism: Choosing a Focused Life in a Noisy World* (Portfolio, 2019)
